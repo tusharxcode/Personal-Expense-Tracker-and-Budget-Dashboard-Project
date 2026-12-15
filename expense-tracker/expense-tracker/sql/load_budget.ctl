@@ -1,0 +1,7 @@
+OPTIONS (SKIP=1)
+LOAD DATA
+INFILE 'data/budgets.csv'
+TRUNCATE INTO TABLE stg_budget
+FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+TRAILING NULLCOLS
+(category, monthly_limit)

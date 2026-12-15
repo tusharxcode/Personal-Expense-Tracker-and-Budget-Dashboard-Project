@@ -1,0 +1,536 @@
+txn_id,txn_date,description,category,payment_method,txn_type,amount,signed_amount,month,month_start,is_month_end,category_source
+T00001,2026-01-01,Fruit and vegetables,Food,UPI,EXPENSE,407.0,407.0,2026-01,2026-01-01,0,original
+T00002,2026-01-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-01,2026-01-01,0,original
+T00003,2026-01-03,Dinner with friends,Food,Credit Card,EXPENSE,359.0,359.0,2026-01,2026-01-01,0,original
+T00004,2026-01-04,D-Mart groceries,Food,Debit Card,EXPENSE,110.0,110.0,2026-01,2026-01-01,0,original
+T00005,2026-01-05,Bus pass top-up,Transport,Credit Card,EXPENSE,274.0,274.0,2026-01,2026-01-01,0,original
+T00006,2026-01-05,D-Mart groceries,Food,Cash,EXPENSE,72.0,72.0,2026-01,2026-01-01,0,original
+T00007,2026-01-05,Electricity bill,Bills,Credit Card,EXPENSE,1027.0,1027.0,2026-01,2026-01-01,0,original
+T00008,2026-01-07,Dinner with friends,Food,UPI,EXPENSE,188.0,188.0,2026-01,2026-01-01,0,original
+T00009,2026-01-08,Swiggy order,Food,UPI,EXPENSE,374.0,374.0,2026-01,2026-01-01,0,original
+T00010,2026-01-08,Udemy course,Education,UPI,EXPENSE,1371.0,1371.0,2026-01,2026-01-01,0,original
+T00011,2026-01-09,Auto fare,Transport,Credit Card,EXPENSE,278.0,278.0,2026-01,2026-01-01,0,original
+T00012,2026-01-09,Dinner with friends,Food,Debit Card,EXPENSE,348.0,348.0,2026-01,2026-01-01,0,original
+T00013,2026-01-10,Metro card recharge,Transport,UPI,EXPENSE,44.0,44.0,2026-01,2026-01-01,0,original
+T00014,2026-01-11,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-01,2026-01-01,0,original
+T00015,2026-01-12,Bakery,Food,Debit Card,EXPENSE,296.0,296.0,2026-01,2026-01-01,0,original
+T00016,2026-01-15,Fruit and vegetables,Food,UPI,EXPENSE,339.0,339.0,2026-01,2026-01-01,0,original
+T00017,2026-01-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-01,2026-01-01,0,original
+T00018,2026-01-15,Uber ride,Transport,Cash,EXPENSE,264.0,264.0,2026-01,2026-01-01,0,original
+T00019,2026-01-16,Canteen lunch,Food,UPI,EXPENSE,306.0,306.0,2026-01,2026-01-01,0,original
+T00020,2026-01-16,Zomato order,Food,Credit Card,EXPENSE,277.0,277.0,2026-01,2026-01-01,0,original
+T00021,2026-01-17,Swiggy order,Food,UPI,EXPENSE,354.0,354.0,2026-01,2026-01-01,0,original
+T00022,2026-01-17,Zomato order,Food,UPI,EXPENSE,234.0,234.0,2026-01,2026-01-01,0,original
+T00023,2026-01-17,Zomato order,Food,Debit Card,EXPENSE,378.0,378.0,2026-01,2026-01-01,0,original
+T00024,2026-01-18,D-Mart groceries,Food,Debit Card,EXPENSE,207.0,207.0,2026-01,2026-01-01,0,original
+T00025,2026-01-18,Dinner with friends,Food,UPI,EXPENSE,402.0,402.0,2026-01,2026-01-01,0,original
+T00026,2026-01-18,Fruit and vegetables,Food,Debit Card,EXPENSE,265.0,265.0,2026-01,2026-01-01,0,original
+T00027,2026-01-18,WiFi broadband,Bills,Credit Card,EXPENSE,600.0,600.0,2026-01,2026-01-01,0,original
+T00028,2026-01-19,Udemy course,Education,UPI,EXPENSE,1349.0,1349.0,2026-01,2026-01-01,0,original
+T00029,2026-01-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-01,2026-01-01,0,original
+T00030,2026-01-22,Uber ride,Transport,UPI,EXPENSE,188.0,188.0,2026-01,2026-01-01,0,keyword_rule
+T00031,2026-01-23,Bus pass top-up,Transport,Debit Card,EXPENSE,172.0,172.0,2026-01,2026-01-01,0,original
+T00032,2026-01-25,Auto fare,Transport,Credit Card,EXPENSE,262.0,262.0,2026-01,2026-01-01,0,original
+T00033,2026-01-25,Canteen lunch,Food,Cash,EXPENSE,85.0,85.0,2026-01,2026-01-01,0,original
+T00034,2026-01-26,Fruit and vegetables,Food,Credit Card,EXPENSE,263.0,263.0,2026-01,2026-01-01,0,original
+T00035,2026-01-27,Fruit and vegetables,Food,Debit Card,EXPENSE,360.0,360.0,2026-01,2026-01-01,0,original
+T00036,2026-01-28,Doctor consultation,Health,Debit Card,EXPENSE,299.0,299.0,2026-01,2026-01-01,0,original
+T00037,2026-01-28,Zomato order,Food,Cash,EXPENSE,380.0,380.0,2026-01,2026-01-01,0,original
+T00038,2026-01-29,Shoes purchase,Shopping,UPI,EXPENSE,1158.0,1158.0,2026-01,2026-01-01,0,original
+T00039,2026-01-30,Auto fare,Transport,UPI,EXPENSE,224.0,224.0,2026-01,2026-01-01,0,original
+T00040,2026-01-30,Bakery,Food,Cash,EXPENSE,252.0,252.0,2026-01,2026-01-01,0,original
+T00041,2026-01-30,Ola ride,Transport,Cash,EXPENSE,257.0,257.0,2026-01,2026-01-01,0,original
+T00042,2026-01-30,Pharmacy purchase,Health,UPI,EXPENSE,244.0,244.0,2026-01,2026-01-01,0,original
+T00043,2026-01-31,Amazon order,Shopping,UPI,EXPENSE,1728.0,1728.0,2026-01,2026-01-01,1,original
+T00044,2026-01-31,Late night Swiggy order,Food,UPI,EXPENSE,429.0,429.0,2026-01,2026-01-01,1,original
+T00045,2026-01-31,Month-end metro recharge,Transport,Cash,EXPENSE,200.0,200.0,2026-01,2026-01-01,1,original
+T00046,2026-01-31,Myntra clothes,Shopping,Debit Card,EXPENSE,1899.0,1899.0,2026-01,2026-01-01,1,original
+T00047,2026-02-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-02,2026-02-01,0,original
+T00048,2026-02-02,Chai and snacks,Food,UPI,EXPENSE,391.0,391.0,2026-02,2026-02-01,0,original
+T00049,2026-02-02,Flipkart order,Shopping,UPI,EXPENSE,1879.0,1879.0,2026-02,2026-02-01,0,original
+T00050,2026-02-02,Refund - Myntra clothes,Shopping,Credit Card,REFUND,1899.0,-1899.0,2026-02,2026-02-01,0,original
+T00051,2026-02-02,Swiggy order,Food,Cash,EXPENSE,291.0,291.0,2026-02,2026-02-01,0,original
+T00052,2026-02-03,Auto fare,Transport,Debit Card,EXPENSE,209.0,209.0,2026-02,2026-02-01,0,original
+T00053,2026-02-04,Auto fare,Transport,UPI,EXPENSE,127.0,127.0,2026-02,2026-02-01,0,original
+T00054,2026-02-04,Bus pass top-up,Transport,Credit Card,EXPENSE,183.0,183.0,2026-02,2026-02-01,0,original
+T00055,2026-02-04,Dinner with friends,Food,UPI,EXPENSE,97.0,97.0,2026-02,2026-02-01,0,original
+T00056,2026-02-05,Chai and snacks,Food,Credit Card,EXPENSE,302.0,302.0,2026-02,2026-02-01,0,original
+T00057,2026-02-05,Chai and snacks,Food,UPI,EXPENSE,324.0,324.0,2026-02,2026-02-01,0,original
+T00058,2026-02-05,D-Mart groceries,Food,Debit Card,EXPENSE,103.0,103.0,2026-02,2026-02-01,0,original
+T00059,2026-02-06,Canteen lunch,Food,UPI,EXPENSE,259.0,259.0,2026-02,2026-02-01,0,original
+T00060,2026-02-07,Fruit and vegetables,Food,UPI,EXPENSE,407.0,407.0,2026-02,2026-02-01,0,keyword_rule
+T00061,2026-02-09,Fruit and vegetables,Food,Debit Card,EXPENSE,314.0,314.0,2026-02,2026-02-01,0,original
+T00062,2026-02-09,Headphones accessory,Shopping,UPI,EXPENSE,2114.0,2114.0,2026-02,2026-02-01,0,original
+T00063,2026-02-10,Bus pass top-up,Transport,Cash,EXPENSE,177.0,177.0,2026-02,2026-02-01,0,original
+T00064,2026-02-10,Canteen lunch,Food,UPI,EXPENSE,236.0,236.0,2026-02,2026-02-01,0,original
+T00065,2026-02-10,Dinner with friends,Food,UPI,EXPENSE,259.0,259.0,2026-02,2026-02-01,0,original
+T00066,2026-02-10,Electricity bill,Bills,UPI,EXPENSE,1065.0,1065.0,2026-02,2026-02-01,0,original
+T00067,2026-02-10,Fruit and vegetables,Food,UPI,EXPENSE,150.0,150.0,2026-02,2026-02-01,0,original
+T00068,2026-02-11,Fruit and vegetables,Food,UPI,EXPENSE,366.0,366.0,2026-02,2026-02-01,0,original
+T00069,2026-02-11,Gaming top-up,Entertainment,UPI,EXPENSE,383.0,383.0,2026-02,2026-02-01,0,original
+T00070,2026-02-11,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-02,2026-02-01,0,original
+T00071,2026-02-14,Dinner with friends,Food,Debit Card,EXPENSE,100.0,100.0,2026-02,2026-02-01,0,original
+T00072,2026-02-14,Online exam fee,Education,UPI,EXPENSE,948.0,948.0,2026-02,2026-02-01,0,original
+T00073,2026-02-15,Bakery,Food,Debit Card,EXPENSE,122.0,122.0,2026-02,2026-02-01,0,original
+T00074,2026-02-15,Canteen lunch,Food,Credit Card,EXPENSE,138.0,138.0,2026-02,2026-02-01,0,original
+T00075,2026-02-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-02,2026-02-01,0,original
+T00076,2026-02-16,Auto fare,Transport,Credit Card,EXPENSE,101.0,101.0,2026-02,2026-02-01,0,original
+T00077,2026-02-16,Bakery,Food,UPI,EXPENSE,409.0,409.0,2026-02,2026-02-01,0,original
+T00078,2026-02-17,Chai and snacks,Food,UPI,EXPENSE,252.0,252.0,2026-02,2026-02-01,0,original
+T00079,2026-02-17,Chai and snacks,Food,Credit Card,EXPENSE,282.0,282.0,2026-02,2026-02-01,0,original
+T00080,2026-02-18,Ola ride,Transport,UPI,EXPENSE,53.0,53.0,2026-02,2026-02-01,0,original
+T00081,2026-02-18,Ola ride,Transport,UPI,EXPENSE,91.0,91.0,2026-02,2026-02-01,0,original
+T00082,2026-02-18,WiFi broadband,Bills,Cash,EXPENSE,600.0,600.0,2026-02,2026-02-01,0,original
+T00083,2026-02-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-02,2026-02-01,0,original
+T00084,2026-02-21,Amazon order,Shopping,UPI,EXPENSE,1437.0,1437.0,2026-02,2026-02-01,0,original
+T00085,2026-02-22,Bus pass top-up,Transport,UPI,EXPENSE,315.0,315.0,2026-02,2026-02-01,0,original
+T00086,2026-02-22,Canteen lunch,Food,Credit Card,EXPENSE,129.0,129.0,2026-02,2026-02-01,0,original
+T00087,2026-02-22,Zomato order,Food,Debit Card,EXPENSE,340.0,340.0,2026-02,2026-02-01,0,original
+T00088,2026-02-25,Bus pass top-up,Transport,Credit Card,EXPENSE,149.0,149.0,2026-02,2026-02-01,0,original
+T00089,2026-02-25,Swiggy order,Food,Credit Card,EXPENSE,73.0,73.0,2026-02,2026-02-01,0,original
+T00090,2026-02-26,Bus pass top-up,Transport,UPI,EXPENSE,180.0,180.0,2026-02,2026-02-01,0,original
+T00091,2026-02-26,Refund - Amazon order,Shopping,UPI,REFUND,1437.0,-1437.0,2026-02,2026-02-01,0,original
+T00092,2026-02-27,Bakery,Food,UPI,EXPENSE,390.0,390.0,2026-02,2026-02-01,0,original
+T00093,2026-02-28,Late night Swiggy order,Food,UPI,EXPENSE,179.0,179.0,2026-02,2026-02-01,1,original
+T00094,2026-02-28,Month-end metro recharge,Transport,UPI,EXPENSE,200.0,200.0,2026-02,2026-02-01,1,original
+T00095,2026-02-28,Ola ride,Transport,UPI,EXPENSE,158.0,158.0,2026-02,2026-02-01,1,original
+T00096,2026-02-28,Ola ride,Transport,Credit Card,EXPENSE,220.0,220.0,2026-02,2026-02-01,1,original
+T00097,2026-03-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-03,2026-03-01,0,original
+T00098,2026-03-02,Auto fare,Transport,Credit Card,EXPENSE,234.0,234.0,2026-03,2026-03-01,0,keyword_rule
+T00099,2026-03-02,D-Mart groceries,Food,Cash,EXPENSE,234.0,234.0,2026-03,2026-03-01,0,original
+T00100,2026-03-04,Uber ride,Transport,Cash,EXPENSE,112.0,112.0,2026-03,2026-03-01,0,original
+T00101,2026-03-05,Bakery,Food,Cash,EXPENSE,365.0,365.0,2026-03,2026-03-01,0,original
+T00102,2026-03-05,Electricity bill,Bills,UPI,EXPENSE,1017.0,1017.0,2026-03,2026-03-01,0,original
+T00103,2026-03-05,Pharmacy purchase,Health,UPI,EXPENSE,179.0,179.0,2026-03,2026-03-01,0,original
+T00104,2026-03-06,Movie tickets,Entertainment,UPI,EXPENSE,341.0,341.0,2026-03,2026-03-01,0,original
+T00105,2026-03-07,Swiggy order,Food,UPI,EXPENSE,117.0,117.0,2026-03,2026-03-01,0,original
+T00106,2026-03-08,Swiggy order,Food,UPI,EXPENSE,68.0,68.0,2026-03,2026-03-01,0,original
+T00107,2026-03-09,Ola ride,Transport,UPI,EXPENSE,91.0,91.0,2026-03,2026-03-01,0,original
+T00108,2026-03-10,Metro card recharge,Transport,Cash,EXPENSE,319.0,319.0,2026-03,2026-03-01,0,original
+T00109,2026-03-10,Metro card recharge,Transport,Debit Card,EXPENSE,108.0,108.0,2026-03,2026-03-01,0,original
+T00110,2026-03-10,Uber ride,Transport,UPI,EXPENSE,137.0,137.0,2026-03,2026-03-01,0,original
+T00111,2026-03-11,Chai and snacks,Food,UPI,EXPENSE,251.0,251.0,2026-03,2026-03-01,0,original
+T00112,2026-03-11,Jio mobile recharge,Bills,Cash,EXPENSE,349.0,349.0,2026-03,2026-03-01,0,original
+T00113,2026-03-11,Swiggy order,Food,UPI,EXPENSE,337.0,337.0,2026-03,2026-03-01,0,original
+T00114,2026-03-12,Chai and snacks,Food,UPI,EXPENSE,347.0,347.0,2026-03,2026-03-01,0,original
+T00115,2026-03-13,Dinner with friends,Food,Debit Card,EXPENSE,182.0,182.0,2026-03,2026-03-01,0,original
+T00116,2026-03-13,Metro card recharge,Transport,UPI,EXPENSE,320.0,320.0,2026-03,2026-03-01,0,original
+T00117,2026-03-14,Ola ride,Transport,UPI,EXPENSE,288.0,288.0,2026-03,2026-03-01,0,original
+T00118,2026-03-14,Uber ride,Transport,UPI,EXPENSE,128.0,128.0,2026-03,2026-03-01,0,original
+T00119,2026-03-14,Zomato order,Food,UPI,EXPENSE,411.0,411.0,2026-03,2026-03-01,0,original
+T00532,2026-03-14,UPI-98213 payment,Uncategorised,UPI,EXPENSE,350.0,350.0,2026-03,2026-03-01,0,uncategorised
+T00120,2026-03-15,Fruit and vegetables,Food,Debit Card,EXPENSE,340.0,340.0,2026-03,2026-03-01,0,original
+T00121,2026-03-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-03,2026-03-01,0,original
+T00122,2026-03-16,Bowling with friends,Entertainment,Credit Card,EXPENSE,432.0,432.0,2026-03,2026-03-01,0,original
+T00123,2026-03-16,Swiggy order,Food,Cash,EXPENSE,173.0,173.0,2026-03,2026-03-01,0,original
+T00124,2026-03-17,Bakery,Food,Cash,EXPENSE,88.0,88.0,2026-03,2026-03-01,0,original
+T00125,2026-03-17,Canteen lunch,Food,Cash,EXPENSE,264.0,264.0,2026-03,2026-03-01,0,original
+T00126,2026-03-17,Dental check-up,Health,Cash,EXPENSE,871.0,871.0,2026-03,2026-03-01,0,original
+T00127,2026-03-17,WiFi broadband,Bills,UPI,EXPENSE,600.0,600.0,2026-03,2026-03-01,0,original
+T00128,2026-03-18,Fruit and vegetables,Food,UPI,EXPENSE,273.0,273.0,2026-03,2026-03-01,0,original
+T00129,2026-03-18,Ola ride,Transport,Credit Card,EXPENSE,197.0,197.0,2026-03,2026-03-01,0,original
+T00130,2026-03-18,Swiggy order,Food,Cash,EXPENSE,398.0,398.0,2026-03,2026-03-01,0,original
+T00131,2026-03-19,Canteen lunch,Food,Debit Card,EXPENSE,242.0,242.0,2026-03,2026-03-01,0,original
+T00132,2026-03-19,Zomato order,Food,Credit Card,EXPENSE,151.0,151.0,2026-03,2026-03-01,0,original
+T00133,2026-03-20,Chai and snacks,Food,Debit Card,EXPENSE,364.0,364.0,2026-03,2026-03-01,0,original
+T00134,2026-03-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-03,2026-03-01,0,original
+T00135,2026-03-20,Swiggy order,Food,UPI,EXPENSE,266.0,266.0,2026-03,2026-03-01,0,original
+T00136,2026-03-20,Zomato order,Food,UPI,EXPENSE,120.0,120.0,2026-03,2026-03-01,0,original
+T00137,2026-03-21,D-Mart groceries,Food,Debit Card,EXPENSE,74.0,74.0,2026-03,2026-03-01,0,original
+T00138,2026-03-22,Chai and snacks,Food,UPI,EXPENSE,124.0,124.0,2026-03,2026-03-01,0,original
+T00139,2026-03-23,Bakery,Food,Cash,EXPENSE,208.0,208.0,2026-03,2026-03-01,0,original
+T00140,2026-03-23,Dinner with friends,Food,UPI,EXPENSE,72.0,72.0,2026-03,2026-03-01,0,original
+T00141,2026-03-24,Amazon order,Shopping,Credit Card,EXPENSE,2135.0,2135.0,2026-03,2026-03-01,0,original
+T00142,2026-03-27,Online exam fee,Education,UPI,EXPENSE,230.0,230.0,2026-03,2026-03-01,0,original
+T00143,2026-03-27,Swiggy order,Food,UPI,EXPENSE,381.0,381.0,2026-03,2026-03-01,0,original
+T00144,2026-03-28,D-Mart groceries,Food,UPI,EXPENSE,259.0,259.0,2026-03,2026-03-01,0,original
+T00145,2026-03-28,Refund - Amazon order,Shopping,Credit Card,REFUND,2135.0,-2135.0,2026-03,2026-03-01,0,original
+T00146,2026-03-29,D-Mart groceries,Food,UPI,EXPENSE,156.0,156.0,2026-03,2026-03-01,0,original
+T00147,2026-03-29,Metro card recharge,Transport,Credit Card,EXPENSE,191.0,191.0,2026-03,2026-03-01,0,original
+T00148,2026-03-30,Dinner with friends,Food,UPI,EXPENSE,190.0,190.0,2026-03,2026-03-01,0,original
+T00149,2026-03-31,Bakery,Food,Cash,EXPENSE,89.0,89.0,2026-03,2026-03-01,1,original
+T00150,2026-03-31,Bakery,Food,Cash,EXPENSE,130.0,130.0,2026-03,2026-03-01,1,original
+T00151,2026-03-31,Bus pass top-up,Transport,Credit Card,EXPENSE,120.0,120.0,2026-03,2026-03-01,1,original
+T00152,2026-03-31,Late night Swiggy order,Food,UPI,EXPENSE,304.0,304.0,2026-03,2026-03-01,1,original
+T00153,2026-03-31,Metro card recharge,Transport,Cash,EXPENSE,307.0,307.0,2026-03,2026-03-01,1,original
+T00154,2026-03-31,Month-end metro recharge,Transport,Credit Card,EXPENSE,200.0,200.0,2026-03,2026-03-01,1,original
+T00155,2026-03-31,Zomato order,Food,Debit Card,EXPENSE,212.0,212.0,2026-03,2026-03-01,1,original
+T00156,2026-04-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-04,2026-04-01,0,original
+T00157,2026-04-02,Ola ride,Transport,Cash,EXPENSE,101.0,101.0,2026-04,2026-04-01,0,original
+T00158,2026-04-03,Zomato order,Food,Debit Card,EXPENSE,104.0,104.0,2026-04,2026-04-01,0,original
+T00159,2026-04-04,Ola ride,Transport,UPI,EXPENSE,208.0,208.0,2026-04,2026-04-01,0,original
+T00160,2026-04-04,Zomato order,Food,UPI,EXPENSE,255.0,255.0,2026-04,2026-04-01,0,original
+T00161,2026-04-05,Zomato order,Food,UPI,EXPENSE,197.0,197.0,2026-04,2026-04-01,0,original
+T00162,2026-04-06,Chai and snacks,Food,UPI,EXPENSE,297.0,297.0,2026-04,2026-04-01,0,original
+T00163,2026-04-06,Electricity bill,Bills,Credit Card,EXPENSE,1313.0,1313.0,2026-04,2026-04-01,0,original
+T00164,2026-04-06,Uber ride,Transport,Credit Card,EXPENSE,176.0,176.0,2026-04,2026-04-01,0,original
+T00165,2026-04-07,Auto fare,Transport,Cash,EXPENSE,220.0,220.0,2026-04,2026-04-01,0,original
+T00166,2026-04-07,Headphones accessory,Shopping,UPI,EXPENSE,1778.0,1778.0,2026-04,2026-04-01,0,original
+T00167,2026-04-08,Canteen lunch,Food,Debit Card,EXPENSE,226.0,226.0,2026-04,2026-04-01,0,original
+T00168,2026-04-09,Bus pass top-up,Transport,UPI,EXPENSE,229.0,229.0,2026-04,2026-04-01,0,original
+T00169,2026-04-11,Dinner with friends,Food,UPI,EXPENSE,232.0,232.0,2026-04,2026-04-01,0,original
+T00170,2026-04-11,Uber ride,Transport,Cash,EXPENSE,244.0,244.0,2026-04,2026-04-01,0,original
+T00171,2026-04-11,Zomato order,Food,UPI,EXPENSE,223.0,223.0,2026-04,2026-04-01,0,original
+T00172,2026-04-12,Fruit and vegetables,Food,UPI,EXPENSE,315.0,315.0,2026-04,2026-04-01,0,original
+T00173,2026-04-12,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-04,2026-04-01,0,original
+T00174,2026-04-13,Swiggy order,Food,Cash,EXPENSE,341.0,341.0,2026-04,2026-04-01,0,original
+T00175,2026-04-14,Pharmacy purchase,Health,Credit Card,EXPENSE,339.0,339.0,2026-04,2026-04-01,0,original
+T00176,2026-04-15,Canteen lunch,Food,UPI,EXPENSE,280.0,280.0,2026-04,2026-04-01,0,original
+T00177,2026-04-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-04,2026-04-01,0,original
+T00178,2026-04-15,WiFi broadband,Bills,UPI,EXPENSE,600.0,600.0,2026-04,2026-04-01,0,original
+T00179,2026-04-17,Bakery,Food,Cash,EXPENSE,225.0,225.0,2026-04,2026-04-01,0,original
+T00180,2026-04-18,Chai and snacks,Food,Cash,EXPENSE,243.0,243.0,2026-04,2026-04-01,0,original
+T00181,2026-04-18,D-Mart groceries,Food,UPI,EXPENSE,179.0,179.0,2026-04,2026-04-01,0,original
+T00182,2026-04-18,Ola ride,Transport,UPI,EXPENSE,315.0,315.0,2026-04,2026-04-01,0,original
+T00183,2026-04-19,Bus pass top-up,Transport,Debit Card,EXPENSE,252.0,252.0,2026-04,2026-04-01,0,original
+T00184,2026-04-19,Fruit and vegetables,Food,Debit Card,EXPENSE,384.0,384.0,2026-04,2026-04-01,0,original
+T00185,2026-04-20,D-Mart groceries,Food,UPI,EXPENSE,391.0,391.0,2026-04,2026-04-01,0,original
+T00186,2026-04-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-04,2026-04-01,0,original
+T00187,2026-04-22,Fruit and vegetables,Food,UPI,EXPENSE,266.0,266.0,2026-04,2026-04-01,0,original
+T00188,2026-04-23,Flipkart order,Shopping,Credit Card,EXPENSE,572.0,572.0,2026-04,2026-04-01,0,original
+T00189,2026-04-23,Gaming top-up,Entertainment,UPI,EXPENSE,305.0,305.0,2026-04,2026-04-01,0,original
+T00190,2026-04-23,Metro card recharge,Transport,UPI,EXPENSE,106.0,106.0,2026-04,2026-04-01,0,original
+T00191,2026-04-25,Auto fare,Transport,Credit Card,EXPENSE,319.0,319.0,2026-04,2026-04-01,0,original
+T00192,2026-04-25,D-Mart groceries,Food,Cash,EXPENSE,195.0,195.0,2026-04,2026-04-01,0,original
+T00193,2026-04-25,Ola ride,Transport,Credit Card,EXPENSE,274.0,274.0,2026-04,2026-04-01,0,original
+T00194,2026-04-27,Dinner with friends,Food,UPI,EXPENSE,168.0,168.0,2026-04,2026-04-01,0,original
+T00195,2026-04-27,Fruit and vegetables,Food,UPI,EXPENSE,359.0,359.0,2026-04,2026-04-01,0,original
+T00196,2026-04-27,Fruit and vegetables,Food,UPI,EXPENSE,194.0,194.0,2026-04,2026-04-01,0,original
+T00197,2026-04-28,Auto fare,Transport,UPI,EXPENSE,213.0,213.0,2026-04,2026-04-01,0,original
+T00198,2026-04-28,Bakery,Food,Debit Card,EXPENSE,239.0,239.0,2026-04,2026-04-01,0,original
+T00199,2026-04-28,Metro card recharge,Transport,UPI,EXPENSE,207.0,207.0,2026-04,2026-04-01,0,original
+T00200,2026-04-30,Late night Swiggy order,Food,UPI,EXPENSE,324.0,324.0,2026-04,2026-04-01,1,original
+T00201,2026-04-30,Month-end metro recharge,Transport,UPI,EXPENSE,200.0,200.0,2026-04,2026-04-01,1,original
+T00202,2026-04-30,Textbook purchase,Education,Cash,EXPENSE,1447.0,1447.0,2026-04,2026-04-01,1,original
+T00203,2026-05-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-05,2026-05-01,0,original
+T00204,2026-05-01,Uber ride,Transport,UPI,EXPENSE,88.0,88.0,2026-05,2026-05-01,0,original
+T00205,2026-05-02,Ola ride,Transport,Debit Card,EXPENSE,118.0,118.0,2026-05,2026-05-01,0,original
+T00206,2026-05-03,Bakery,Food,UPI,EXPENSE,310.0,310.0,2026-05,2026-05-01,0,original
+T00207,2026-05-03,Canteen lunch,Food,Credit Card,EXPENSE,191.0,191.0,2026-05,2026-05-01,0,original
+T00208,2026-05-05,Bus pass top-up,Transport,Debit Card,EXPENSE,60.0,60.0,2026-05,2026-05-01,0,original
+T00209,2026-05-06,Headphones accessory,Shopping,UPI,EXPENSE,791.0,791.0,2026-05,2026-05-01,0,original
+T00210,2026-05-07,Bakery,Food,Credit Card,EXPENSE,200.0,200.0,2026-05,2026-05-01,0,original
+T00211,2026-05-07,Electricity bill,Bills,Debit Card,EXPENSE,1321.0,1321.0,2026-05,2026-05-01,0,original
+T00212,2026-05-07,Online exam fee,Education,Credit Card,EXPENSE,424.0,424.0,2026-05,2026-05-01,0,original
+T00213,2026-05-08,Chai and snacks,Food,Credit Card,EXPENSE,279.0,279.0,2026-05,2026-05-01,0,original
+T00214,2026-05-09,Bus pass top-up,Transport,UPI,EXPENSE,222.0,222.0,2026-05,2026-05-01,0,original
+T00533,2026-05-09,Misc payment,Uncategorised,UPI,EXPENSE,500.0,500.0,2026-05,2026-05-01,0,uncategorised
+T00215,2026-05-13,Chai and snacks,Food,Credit Card,EXPENSE,137.0,137.0,2026-05,2026-05-01,0,original
+T00216,2026-05-13,Jio mobile recharge,Bills,Debit Card,EXPENSE,349.0,349.0,2026-05,2026-05-01,0,original
+T00217,2026-05-14,Shoes purchase,Shopping,UPI,EXPENSE,808.0,808.0,2026-05,2026-05-01,0,original
+T00218,2026-05-15,Auto fare,Transport,UPI,EXPENSE,119.0,119.0,2026-05,2026-05-01,0,original
+T00219,2026-05-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-05,2026-05-01,0,original
+T00220,2026-05-15,Ola ride,Transport,Cash,EXPENSE,135.0,135.0,2026-05,2026-05-01,0,original
+T00221,2026-05-16,Bakery,Food,Debit Card,EXPENSE,189.0,189.0,2026-05,2026-05-01,0,original
+T00222,2026-05-16,Refund - Shoes purchase,Shopping,UPI,REFUND,808.0,-808.0,2026-05,2026-05-01,0,original
+T00223,2026-05-17,Dinner with friends,Food,UPI,EXPENSE,382.0,382.0,2026-05,2026-05-01,0,original
+T00224,2026-05-17,Metro card recharge,Transport,UPI,EXPENSE,317.0,317.0,2026-05,2026-05-01,0,original
+T00225,2026-05-17,WiFi broadband,Bills,UPI,EXPENSE,600.0,600.0,2026-05,2026-05-01,0,original
+T00226,2026-05-18,Bakery,Food,Cash,EXPENSE,246.0,246.0,2026-05,2026-05-01,0,original
+T00227,2026-05-18,Canteen lunch,Food,UPI,EXPENSE,133.0,133.0,2026-05,2026-05-01,0,original
+T00228,2026-05-19,Swiggy order,Food,UPI,EXPENSE,270.0,270.0,2026-05,2026-05-01,0,original
+T00229,2026-05-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-05,2026-05-01,0,original
+T00230,2026-05-21,Bus pass top-up,Transport,Credit Card,EXPENSE,290.0,290.0,2026-05,2026-05-01,0,original
+T00231,2026-05-21,Fruit and vegetables,Food,UPI,EXPENSE,128.0,128.0,2026-05,2026-05-01,0,original
+T00232,2026-05-22,Bakery,Food,UPI,EXPENSE,244.0,244.0,2026-05,2026-05-01,0,original
+T00233,2026-05-24,D-Mart groceries,Food,Credit Card,EXPENSE,307.0,307.0,2026-05,2026-05-01,0,original
+T00234,2026-05-26,D-Mart groceries,Food,UPI,EXPENSE,310.0,310.0,2026-05,2026-05-01,0,original
+T00235,2026-05-26,Metro card recharge,Transport,UPI,EXPENSE,131.0,131.0,2026-05,2026-05-01,0,original
+T00236,2026-05-26,Swiggy order,Food,UPI,EXPENSE,401.0,401.0,2026-05,2026-05-01,0,original
+T00237,2026-05-27,Dinner with friends,Food,UPI,EXPENSE,215.0,215.0,2026-05,2026-05-01,0,original
+T00238,2026-05-28,Canteen lunch,Food,UPI,EXPENSE,323.0,323.0,2026-05,2026-05-01,0,original
+T00239,2026-05-28,Flipkart order,Shopping,UPI,EXPENSE,1073.0,1073.0,2026-05,2026-05-01,0,original
+T00240,2026-05-28,Textbook purchase,Education,Debit Card,EXPENSE,966.0,966.0,2026-05,2026-05-01,0,original
+T00241,2026-05-30,Chai and snacks,Food,Debit Card,EXPENSE,74.0,74.0,2026-05,2026-05-01,0,original
+T00242,2026-05-31,Late night Swiggy order,Food,Cash,EXPENSE,335.0,335.0,2026-05,2026-05-01,1,original
+T00243,2026-05-31,Month-end metro recharge,Transport,UPI,EXPENSE,200.0,200.0,2026-05,2026-05-01,1,original
+T00244,2026-05-31,Uber ride,Transport,UPI,EXPENSE,193.0,193.0,2026-05,2026-05-01,1,original
+T00245,2026-06-01,Canteen lunch,Food,Cash,EXPENSE,391.0,391.0,2026-06,2026-06-01,0,original
+T00246,2026-06-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-06,2026-06-01,0,original
+T00247,2026-06-01,Swiggy order,Food,Credit Card,EXPENSE,96.0,96.0,2026-06,2026-06-01,0,original
+T00248,2026-06-02,Bus pass top-up,Transport,UPI,EXPENSE,278.0,278.0,2026-06,2026-06-01,0,original
+T00249,2026-06-02,Metro card recharge,Transport,Credit Card,EXPENSE,126.0,126.0,2026-06,2026-06-01,0,original
+T00250,2026-06-02,Zomato order,Food,UPI,EXPENSE,362.0,362.0,2026-06,2026-06-01,0,original
+T00251,2026-06-03,Canteen lunch,Food,UPI,EXPENSE,333.0,333.0,2026-06,2026-06-01,0,original
+T00252,2026-06-03,Fruit and vegetables,Food,UPI,EXPENSE,299.0,299.0,2026-06,2026-06-01,0,original
+T00253,2026-06-03,Fruit and vegetables,Food,UPI,EXPENSE,348.0,348.0,2026-06,2026-06-01,0,original
+T00254,2026-06-04,Bus pass top-up,Transport,UPI,EXPENSE,228.0,228.0,2026-06,2026-06-01,0,original
+T00255,2026-06-05,D-Mart groceries,Food,UPI,EXPENSE,301.0,301.0,2026-06,2026-06-01,0,original
+T00256,2026-06-05,Swiggy order,Food,Debit Card,EXPENSE,113.0,113.0,2026-06,2026-06-01,0,original
+T00257,2026-06-07,Dinner with friends,Food,Debit Card,EXPENSE,156.0,156.0,2026-06,2026-06-01,0,original
+T00258,2026-06-07,Electricity bill,Bills,Cash,EXPENSE,1344.0,1344.0,2026-06,2026-06-01,0,original
+T00259,2026-06-09,Auto fare,Transport,UPI,EXPENSE,53.0,53.0,2026-06,2026-06-01,0,original
+T00260,2026-06-09,Metro card recharge,Transport,UPI,EXPENSE,83.0,83.0,2026-06,2026-06-01,0,original
+T00261,2026-06-10,Ola ride,Transport,UPI,EXPENSE,306.0,306.0,2026-06,2026-06-01,0,original
+T00262,2026-06-11,Fruit and vegetables,Food,UPI,EXPENSE,413.0,413.0,2026-06,2026-06-01,0,original
+T00263,2026-06-12,Canteen lunch,Food,UPI,EXPENSE,118.0,118.0,2026-06,2026-06-01,0,original
+T00264,2026-06-12,Dinner with friends,Food,Debit Card,EXPENSE,64.0,64.0,2026-06,2026-06-01,0,original
+T00265,2026-06-13,Auto fare,Transport,UPI,EXPENSE,311.0,311.0,2026-06,2026-06-01,0,original
+T00266,2026-06-13,Chai and snacks,Food,UPI,EXPENSE,323.0,323.0,2026-06,2026-06-01,0,original
+T00267,2026-06-13,Fruit and vegetables,Food,Debit Card,EXPENSE,374.0,374.0,2026-06,2026-06-01,0,original
+T00268,2026-06-13,Swiggy order,Food,Cash,EXPENSE,417.0,417.0,2026-06,2026-06-01,0,original
+T00269,2026-06-13,Uber ride,Transport,Debit Card,EXPENSE,94.0,94.0,2026-06,2026-06-01,0,original
+T00270,2026-06-13,Uber ride,Transport,UPI,EXPENSE,165.0,165.0,2026-06,2026-06-01,0,original
+T00271,2026-06-14,Jio mobile recharge,Bills,Credit Card,EXPENSE,349.0,349.0,2026-06,2026-06-01,0,original
+T00272,2026-06-14,Swiggy order,Food,UPI,EXPENSE,310.0,310.0,2026-06,2026-06-01,0,original
+T00273,2026-06-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-06,2026-06-01,0,original
+T00274,2026-06-16,Canteen lunch,Food,UPI,EXPENSE,115.0,115.0,2026-06,2026-06-01,0,original
+T00275,2026-06-16,Ola ride,Transport,Cash,EXPENSE,236.0,236.0,2026-06,2026-06-01,0,original
+T00276,2026-06-17,Fruit and vegetables,Food,UPI,EXPENSE,199.0,199.0,2026-06,2026-06-01,0,original
+T00277,2026-06-17,Zomato order,Food,Cash,EXPENSE,231.0,231.0,2026-06,2026-06-01,0,original
+T00278,2026-06-18,Bakery,Food,Cash,EXPENSE,190.0,190.0,2026-06,2026-06-01,0,original
+T00279,2026-06-18,Chai and snacks,Food,Debit Card,EXPENSE,243.0,243.0,2026-06,2026-06-01,0,original
+T00280,2026-06-18,Swiggy order,Food,UPI,EXPENSE,138.0,138.0,2026-06,2026-06-01,0,keyword_rule
+T00281,2026-06-18,WiFi broadband,Bills,UPI,EXPENSE,600.0,600.0,2026-06,2026-06-01,0,original
+T00282,2026-06-18,Zomato order,Food,UPI,EXPENSE,201.0,201.0,2026-06,2026-06-01,0,original
+T00283,2026-06-19,Uber ride,Transport,Debit Card,EXPENSE,127.0,127.0,2026-06,2026-06-01,0,original
+T00284,2026-06-20,Bus pass top-up,Transport,Credit Card,EXPENSE,125.0,125.0,2026-06,2026-06-01,0,original
+T00285,2026-06-20,Canteen lunch,Food,UPI,EXPENSE,284.0,284.0,2026-06,2026-06-01,0,original
+T00286,2026-06-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-06,2026-06-01,0,original
+T00287,2026-06-21,Textbook purchase,Education,UPI,EXPENSE,196.0,196.0,2026-06,2026-06-01,0,original
+T00288,2026-06-22,Movie tickets,Entertainment,Cash,EXPENSE,432.0,432.0,2026-06,2026-06-01,0,original
+T00289,2026-06-24,Chai and snacks,Food,UPI,EXPENSE,119.0,119.0,2026-06,2026-06-01,0,keyword_rule
+T00290,2026-06-25,Zomato order,Food,Debit Card,EXPENSE,361.0,361.0,2026-06,2026-06-01,0,original
+T00291,2026-06-26,D-Mart groceries,Food,Cash,EXPENSE,207.0,207.0,2026-06,2026-06-01,0,original
+T00292,2026-06-26,Movie tickets,Entertainment,Credit Card,EXPENSE,479.0,479.0,2026-06,2026-06-01,0,original
+T00293,2026-06-27,Dental check-up,Health,UPI,EXPENSE,795.0,795.0,2026-06,2026-06-01,0,original
+T00294,2026-06-30,Amazon order,Shopping,Cash,EXPENSE,847.0,847.0,2026-06,2026-06-01,1,original
+T00295,2026-06-30,Late night Swiggy order,Food,UPI,EXPENSE,196.0,196.0,2026-06,2026-06-01,1,original
+T00296,2026-06-30,Month-end metro recharge,Transport,Cash,EXPENSE,200.0,200.0,2026-06,2026-06-01,1,original
+T00297,2026-07-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-07,2026-07-01,0,original
+T00298,2026-07-02,Swiggy order,Food,Debit Card,EXPENSE,271.0,271.0,2026-07,2026-07-01,0,original
+T00299,2026-07-03,Canteen lunch,Food,Cash,EXPENSE,340.0,340.0,2026-07,2026-07-01,0,original
+T00300,2026-07-03,Ola ride,Transport,Credit Card,EXPENSE,42.0,42.0,2026-07,2026-07-01,0,original
+T00301,2026-07-03,Refund - Amazon order,Shopping,Cash,REFUND,847.0,-847.0,2026-07,2026-07-01,0,original
+T00302,2026-07-04,Ola ride,Transport,UPI,EXPENSE,281.0,281.0,2026-07,2026-07-01,0,original
+T00303,2026-07-04,Uber ride,Transport,UPI,EXPENSE,156.0,156.0,2026-07,2026-07-01,0,original
+T00304,2026-07-05,Bakery,Food,Debit Card,EXPENSE,149.0,149.0,2026-07,2026-07-01,0,original
+T00305,2026-07-05,Electricity bill,Bills,UPI,EXPENSE,985.0,985.0,2026-07,2026-07-01,0,original
+T00306,2026-07-06,Chai and snacks,Food,UPI,EXPENSE,318.0,318.0,2026-07,2026-07-01,0,keyword_rule
+T00307,2026-07-06,Fruit and vegetables,Food,UPI,EXPENSE,107.0,107.0,2026-07,2026-07-01,0,original
+T00308,2026-07-08,Zomato order,Food,UPI,EXPENSE,253.0,253.0,2026-07,2026-07-01,0,original
+T00309,2026-07-09,Shoes purchase,Shopping,Credit Card,EXPENSE,1914.0,1914.0,2026-07,2026-07-01,0,original
+T00310,2026-07-11,Bakery,Food,Cash,EXPENSE,102.0,102.0,2026-07,2026-07-01,0,original
+T00311,2026-07-11,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-07,2026-07-01,0,original
+T00312,2026-07-11,Ola ride,Transport,Credit Card,EXPENSE,274.0,274.0,2026-07,2026-07-01,0,original
+T00313,2026-07-12,Zomato order,Food,Credit Card,EXPENSE,126.0,126.0,2026-07,2026-07-01,0,original
+T00314,2026-07-13,D-Mart groceries,Food,Cash,EXPENSE,390.0,390.0,2026-07,2026-07-01,0,original
+T00315,2026-07-13,Fruit and vegetables,Food,UPI,EXPENSE,104.0,104.0,2026-07,2026-07-01,0,original
+T00316,2026-07-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-07,2026-07-01,0,original
+T00317,2026-07-15,Uber ride,Transport,UPI,EXPENSE,237.0,237.0,2026-07,2026-07-01,0,original
+T00318,2026-07-15,WiFi broadband,Bills,Debit Card,EXPENSE,600.0,600.0,2026-07,2026-07-01,0,original
+T00319,2026-07-16,Concert pass,Entertainment,UPI,EXPENSE,690.0,690.0,2026-07,2026-07-01,0,original
+T00320,2026-07-16,Dinner with friends,Food,Credit Card,EXPENSE,403.0,403.0,2026-07,2026-07-01,0,original
+T00321,2026-07-17,Chai and snacks,Food,UPI,EXPENSE,313.0,313.0,2026-07,2026-07-01,0,original
+T00322,2026-07-17,Metro card recharge,Transport,Debit Card,EXPENSE,115.0,115.0,2026-07,2026-07-01,0,original
+T00323,2026-07-18,Bakery,Food,Credit Card,EXPENSE,176.0,176.0,2026-07,2026-07-01,0,original
+T00324,2026-07-18,Zomato order,Food,Cash,EXPENSE,285.0,285.0,2026-07,2026-07-01,0,original
+T00325,2026-07-18,Zomato order,Food,UPI,EXPENSE,131.0,131.0,2026-07,2026-07-01,0,original
+T00326,2026-07-20,Bus pass top-up,Transport,UPI,EXPENSE,284.0,284.0,2026-07,2026-07-01,0,original
+T00327,2026-07-20,Canteen lunch,Food,UPI,EXPENSE,147.0,147.0,2026-07,2026-07-01,0,original
+T00328,2026-07-20,Metro card recharge,Transport,Debit Card,EXPENSE,117.0,117.0,2026-07,2026-07-01,0,original
+T00329,2026-07-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-07,2026-07-01,0,original
+T00330,2026-07-20,Udemy course,Education,UPI,EXPENSE,518.0,518.0,2026-07,2026-07-01,0,original
+T00331,2026-07-21,Uber ride,Transport,Credit Card,EXPENSE,267.0,267.0,2026-07,2026-07-01,0,keyword_rule
+T00332,2026-07-22,Bus pass top-up,Transport,UPI,EXPENSE,131.0,131.0,2026-07,2026-07-01,0,original
+T00333,2026-07-22,Swiggy order,Food,UPI,EXPENSE,392.0,392.0,2026-07,2026-07-01,0,original
+T00334,2026-07-24,Bus pass top-up,Transport,UPI,EXPENSE,45.0,45.0,2026-07,2026-07-01,0,original
+T00335,2026-07-25,Shoes purchase,Shopping,UPI,EXPENSE,1890.0,1890.0,2026-07,2026-07-01,0,original
+T00336,2026-07-27,Dinner with friends,Food,Cash,EXPENSE,105.0,105.0,2026-07,2026-07-01,0,original
+T00337,2026-07-28,Chai and snacks,Food,Cash,EXPENSE,302.0,302.0,2026-07,2026-07-01,0,original
+T00338,2026-07-31,D-Mart groceries,Food,Cash,EXPENSE,364.0,364.0,2026-07,2026-07-01,1,original
+T00339,2026-07-31,Late night Swiggy order,Food,Cash,EXPENSE,300.0,300.0,2026-07,2026-07-01,1,original
+T00340,2026-07-31,Metro card recharge,Transport,Debit Card,EXPENSE,50.0,50.0,2026-07,2026-07-01,1,original
+T00341,2026-07-31,Month-end metro recharge,Transport,Debit Card,EXPENSE,200.0,200.0,2026-07,2026-07-01,1,original
+T00342,2026-08-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-08,2026-08-01,0,original
+T00343,2026-08-03,Movie tickets,Entertainment,Debit Card,EXPENSE,601.0,601.0,2026-08,2026-08-01,0,original
+T00344,2026-08-03,Uber ride,Transport,UPI,EXPENSE,99.0,99.0,2026-08,2026-08-01,0,original
+T00345,2026-08-04,Uber ride,Transport,Cash,EXPENSE,214.0,214.0,2026-08,2026-08-01,0,original
+T00346,2026-08-05,Auto fare,Transport,UPI,EXPENSE,251.0,251.0,2026-08,2026-08-01,0,original
+T00347,2026-08-05,Fruit and vegetables,Food,Cash,EXPENSE,252.0,252.0,2026-08,2026-08-01,0,original
+T00348,2026-08-05,Shoes purchase,Shopping,UPI,EXPENSE,1354.0,1354.0,2026-08,2026-08-01,0,original
+T00349,2026-08-06,Electricity bill,Bills,UPI,EXPENSE,1380.0,1380.0,2026-08,2026-08-01,0,original
+T00350,2026-08-06,Uber ride,Transport,UPI,EXPENSE,84.0,84.0,2026-08,2026-08-01,0,original
+T00351,2026-08-07,Canteen lunch,Food,Credit Card,EXPENSE,311.0,311.0,2026-08,2026-08-01,0,original
+T00352,2026-08-07,Metro card recharge,Transport,Credit Card,EXPENSE,55.0,55.0,2026-08,2026-08-01,0,original
+T00353,2026-08-08,Metro card recharge,Transport,UPI,EXPENSE,199.0,199.0,2026-08,2026-08-01,0,original
+T00354,2026-08-10,Dinner with friends,Food,UPI,EXPENSE,415.0,415.0,2026-08,2026-08-01,0,original
+T00355,2026-08-11,D-Mart groceries,Food,UPI,EXPENSE,271.0,271.0,2026-08,2026-08-01,0,original
+T00356,2026-08-12,Bus pass top-up,Transport,Debit Card,EXPENSE,90.0,90.0,2026-08,2026-08-01,0,original
+T00357,2026-08-12,Fruit and vegetables,Food,UPI,EXPENSE,184.0,184.0,2026-08,2026-08-01,0,original
+T00358,2026-08-12,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-08,2026-08-01,0,original
+T00359,2026-08-13,Chai and snacks,Food,Credit Card,EXPENSE,375.0,375.0,2026-08,2026-08-01,0,original
+T00360,2026-08-13,Uber ride,Transport,Credit Card,EXPENSE,274.0,274.0,2026-08,2026-08-01,0,original
+T00361,2026-08-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-08,2026-08-01,0,original
+T00362,2026-08-15,Textbook purchase,Education,Cash,EXPENSE,819.0,819.0,2026-08,2026-08-01,0,original
+T00363,2026-08-16,Ola ride,Transport,Credit Card,EXPENSE,262.0,262.0,2026-08,2026-08-01,0,original
+T00364,2026-08-16,Swiggy order,Food,UPI,EXPENSE,373.0,373.0,2026-08,2026-08-01,0,original
+T00365,2026-08-16,WiFi broadband,Bills,Debit Card,EXPENSE,600.0,600.0,2026-08,2026-08-01,0,original
+T00366,2026-08-17,Bakery,Food,Debit Card,EXPENSE,239.0,239.0,2026-08,2026-08-01,0,original
+T00367,2026-08-17,Chai and snacks,Food,Debit Card,EXPENSE,66.0,66.0,2026-08,2026-08-01,0,original
+T00368,2026-08-17,D-Mart groceries,Food,Cash,EXPENSE,79.0,79.0,2026-08,2026-08-01,0,original
+T00369,2026-08-17,Dinner with friends,Food,Credit Card,EXPENSE,258.0,258.0,2026-08,2026-08-01,0,original
+T00370,2026-08-19,Dinner with friends,Food,Cash,EXPENSE,242.0,242.0,2026-08,2026-08-01,0,original
+T00371,2026-08-20,Bakery,Food,Credit Card,EXPENSE,390.0,390.0,2026-08,2026-08-01,0,original
+T00372,2026-08-20,Chai and snacks,Food,UPI,EXPENSE,213.0,213.0,2026-08,2026-08-01,0,original
+T00373,2026-08-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-08,2026-08-01,0,original
+T00374,2026-08-21,Uber ride,Transport,Credit Card,EXPENSE,137.0,137.0,2026-08,2026-08-01,0,original
+T00534,2026-08-21,Transfer to friend,Uncategorised,UPI,EXPENSE,1200.0,1200.0,2026-08,2026-08-01,0,uncategorised
+T00375,2026-08-23,D-Mart groceries,Food,Credit Card,EXPENSE,400.0,400.0,2026-08,2026-08-01,0,original
+T00376,2026-08-24,Swiggy order,Food,Credit Card,EXPENSE,365.0,365.0,2026-08,2026-08-01,0,original
+T00377,2026-08-26,Bowling with friends,Entertainment,UPI,EXPENSE,635.0,635.0,2026-08,2026-08-01,0,original
+T00378,2026-08-28,Auto fare,Transport,Credit Card,EXPENSE,214.0,214.0,2026-08,2026-08-01,0,original
+T00379,2026-08-28,Dinner with friends,Food,Credit Card,EXPENSE,403.0,403.0,2026-08,2026-08-01,0,original
+T00380,2026-08-28,Swiggy order,Food,UPI,EXPENSE,114.0,114.0,2026-08,2026-08-01,0,original
+T00381,2026-08-29,Bakery,Food,Credit Card,EXPENSE,184.0,184.0,2026-08,2026-08-01,0,original
+T00382,2026-08-29,Pharmacy purchase,Health,Debit Card,EXPENSE,602.0,602.0,2026-08,2026-08-01,0,original
+T00383,2026-08-31,Late night Swiggy order,Food,UPI,EXPENSE,200.0,200.0,2026-08,2026-08-01,1,original
+T00384,2026-08-31,Month-end metro recharge,Transport,Debit Card,EXPENSE,200.0,200.0,2026-08,2026-08-01,1,original
+T00385,2026-09-01,Bakery,Food,Debit Card,EXPENSE,271.0,271.0,2026-09,2026-09-01,0,original
+T00386,2026-09-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-09,2026-09-01,0,original
+T00387,2026-09-02,Swiggy order,Food,Credit Card,EXPENSE,210.0,210.0,2026-09,2026-09-01,0,original
+T00388,2026-09-03,D-Mart groceries,Food,Debit Card,EXPENSE,223.0,223.0,2026-09,2026-09-01,0,original
+T00389,2026-09-04,Auto fare,Transport,UPI,EXPENSE,157.0,157.0,2026-09,2026-09-01,0,keyword_rule
+T00390,2026-09-04,Chai and snacks,Food,UPI,EXPENSE,60.0,60.0,2026-09,2026-09-01,0,original
+T00391,2026-09-05,Metro card recharge,Transport,UPI,EXPENSE,314.0,314.0,2026-09,2026-09-01,0,original
+T00392,2026-09-06,Electricity bill,Bills,Cash,EXPENSE,1138.0,1138.0,2026-09,2026-09-01,0,original
+T00393,2026-09-06,Uber ride,Transport,Credit Card,EXPENSE,227.0,227.0,2026-09,2026-09-01,0,original
+T00394,2026-09-07,Doctor consultation,Health,Credit Card,EXPENSE,623.0,623.0,2026-09,2026-09-01,0,original
+T00395,2026-09-07,Online exam fee,Education,Cash,EXPENSE,426.0,426.0,2026-09,2026-09-01,0,original
+T00396,2026-09-07,Uber ride,Transport,UPI,EXPENSE,79.0,79.0,2026-09,2026-09-01,0,original
+T00397,2026-09-09,Fruit and vegetables,Food,Debit Card,EXPENSE,208.0,208.0,2026-09,2026-09-01,0,original
+T00398,2026-09-09,Swiggy order,Food,Credit Card,EXPENSE,344.0,344.0,2026-09,2026-09-01,0,original
+T00399,2026-09-11,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-09,2026-09-01,0,original
+T00400,2026-09-12,Canteen lunch,Food,UPI,EXPENSE,65.0,65.0,2026-09,2026-09-01,0,original
+T00401,2026-09-12,Dinner with friends,Food,Debit Card,EXPENSE,408.0,408.0,2026-09,2026-09-01,0,original
+T00402,2026-09-12,Swiggy order,Food,Debit Card,EXPENSE,242.0,242.0,2026-09,2026-09-01,0,original
+T00403,2026-09-12,Zomato order,Food,Cash,EXPENSE,270.0,270.0,2026-09,2026-09-01,0,original
+T00404,2026-09-13,Dinner with friends,Food,Debit Card,EXPENSE,373.0,373.0,2026-09,2026-09-01,0,original
+T00405,2026-09-14,D-Mart groceries,Food,UPI,EXPENSE,256.0,256.0,2026-09,2026-09-01,0,original
+T00406,2026-09-14,Metro card recharge,Transport,UPI,EXPENSE,265.0,265.0,2026-09,2026-09-01,0,original
+T00407,2026-09-15,Bus pass top-up,Transport,UPI,EXPENSE,52.0,52.0,2026-09,2026-09-01,0,original
+T00408,2026-09-15,Myntra clothes,Shopping,UPI,EXPENSE,2006.0,2006.0,2026-09,2026-09-01,0,original
+T00409,2026-09-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-09,2026-09-01,0,original
+T00410,2026-09-16,WiFi broadband,Bills,Debit Card,EXPENSE,600.0,600.0,2026-09,2026-09-01,0,original
+T00411,2026-09-18,Auto fare,Transport,Cash,EXPENSE,92.0,92.0,2026-09,2026-09-01,0,original
+T00412,2026-09-18,Swiggy order,Food,UPI,EXPENSE,119.0,119.0,2026-09,2026-09-01,0,original
+T00413,2026-09-19,Auto fare,Transport,UPI,EXPENSE,58.0,58.0,2026-09,2026-09-01,0,original
+T00414,2026-09-19,Bakery,Food,Debit Card,EXPENSE,351.0,351.0,2026-09,2026-09-01,0,original
+T00415,2026-09-19,Shoes purchase,Shopping,Debit Card,EXPENSE,2082.0,2082.0,2026-09,2026-09-01,0,original
+T00416,2026-09-20,Auto fare,Transport,UPI,EXPENSE,64.0,64.0,2026-09,2026-09-01,0,original
+T00417,2026-09-20,Bakery,Food,UPI,EXPENSE,416.0,416.0,2026-09,2026-09-01,0,original
+T00418,2026-09-20,Bus pass top-up,Transport,Cash,EXPENSE,304.0,304.0,2026-09,2026-09-01,0,original
+T00419,2026-09-20,D-Mart groceries,Food,Debit Card,EXPENSE,192.0,192.0,2026-09,2026-09-01,0,original
+T00420,2026-09-20,Dinner with friends,Food,UPI,EXPENSE,405.0,405.0,2026-09,2026-09-01,0,original
+T00421,2026-09-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-09,2026-09-01,0,original
+T00422,2026-09-20,Uber ride,Transport,UPI,EXPENSE,188.0,188.0,2026-09,2026-09-01,0,original
+T00423,2026-09-23,Metro card recharge,Transport,UPI,EXPENSE,41.0,41.0,2026-09,2026-09-01,0,original
+T00424,2026-09-23,Uber ride,Transport,UPI,EXPENSE,93.0,93.0,2026-09,2026-09-01,0,original
+T00425,2026-09-24,Bakery,Food,Debit Card,EXPENSE,188.0,188.0,2026-09,2026-09-01,0,original
+T00426,2026-09-24,D-Mart groceries,Food,Cash,EXPENSE,166.0,166.0,2026-09,2026-09-01,0,original
+T00427,2026-09-24,Zomato order,Food,UPI,EXPENSE,398.0,398.0,2026-09,2026-09-01,0,original
+T00428,2026-09-25,Movie tickets,Entertainment,UPI,EXPENSE,657.0,657.0,2026-09,2026-09-01,0,original
+T00429,2026-09-26,Zomato order,Food,UPI,EXPENSE,415.0,415.0,2026-09,2026-09-01,0,original
+T00430,2026-09-27,Canteen lunch,Food,Debit Card,EXPENSE,330.0,330.0,2026-09,2026-09-01,0,original
+T00431,2026-09-27,D-Mart groceries,Food,UPI,EXPENSE,195.0,195.0,2026-09,2026-09-01,0,original
+T00432,2026-09-28,D-Mart groceries,Food,Cash,EXPENSE,179.0,179.0,2026-09,2026-09-01,0,original
+T00433,2026-09-30,Fruit and vegetables,Food,UPI,EXPENSE,143.0,143.0,2026-09,2026-09-01,1,original
+T00434,2026-09-30,Late night Swiggy order,Food,UPI,EXPENSE,301.0,301.0,2026-09,2026-09-01,1,original
+T00435,2026-09-30,Month-end metro recharge,Transport,UPI,EXPENSE,200.0,200.0,2026-09,2026-09-01,1,original
+T00436,2026-09-30,Uber ride,Transport,UPI,EXPENSE,252.0,252.0,2026-09,2026-09-01,1,original
+T00437,2026-10-01,Bakery,Food,UPI,EXPENSE,163.0,163.0,2026-10,2026-10-01,0,original
+T00438,2026-10-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-10,2026-10-01,0,original
+T00439,2026-10-03,Canteen lunch,Food,UPI,EXPENSE,379.0,379.0,2026-10,2026-10-01,0,original
+T00440,2026-10-03,D-Mart groceries,Food,Credit Card,EXPENSE,335.0,335.0,2026-10,2026-10-01,0,original
+T00441,2026-10-04,Chai and snacks,Food,UPI,EXPENSE,217.0,217.0,2026-10,2026-10-01,0,original
+T00442,2026-10-04,Ola ride,Transport,UPI,EXPENSE,256.0,256.0,2026-10,2026-10-01,0,original
+T00443,2026-10-04,Zomato order,Food,UPI,EXPENSE,413.0,413.0,2026-10,2026-10-01,0,original
+T00444,2026-10-05,Auto fare,Transport,UPI,EXPENSE,246.0,246.0,2026-10,2026-10-01,0,original
+T00445,2026-10-05,Chai and snacks,Food,UPI,EXPENSE,342.0,342.0,2026-10,2026-10-01,0,original
+T00535,2026-10-05,Unknown merchant,Uncategorised,UPI,EXPENSE,275.0,275.0,2026-10,2026-10-01,0,uncategorised
+T00446,2026-10-06,Auto fare,Transport,UPI,EXPENSE,107.0,107.0,2026-10,2026-10-01,0,original
+T00447,2026-10-06,Electricity bill,Bills,Debit Card,EXPENSE,1177.0,1177.0,2026-10,2026-10-01,0,original
+T00448,2026-10-06,Udemy course,Education,UPI,EXPENSE,1042.0,1042.0,2026-10,2026-10-01,0,original
+T00449,2026-10-07,Amazon order,Shopping,Debit Card,EXPENSE,1212.0,1212.0,2026-10,2026-10-01,0,original
+T00450,2026-10-07,Canteen lunch,Food,Debit Card,EXPENSE,244.0,244.0,2026-10,2026-10-01,0,original
+T00451,2026-10-08,Chai and snacks,Food,UPI,EXPENSE,234.0,234.0,2026-10,2026-10-01,0,original
+T00452,2026-10-08,Stationery and xerox,Education,Credit Card,EXPENSE,732.0,732.0,2026-10,2026-10-01,0,original
+T00453,2026-10-09,Dinner with friends,Food,Debit Card,EXPENSE,96.0,96.0,2026-10,2026-10-01,0,keyword_rule
+T00454,2026-10-09,Fruit and vegetables,Food,Cash,EXPENSE,261.0,261.0,2026-10,2026-10-01,0,original
+T00455,2026-10-11,D-Mart groceries,Food,UPI,EXPENSE,212.0,212.0,2026-10,2026-10-01,0,original
+T00456,2026-10-11,Jio mobile recharge,Bills,UPI,EXPENSE,349.0,349.0,2026-10,2026-10-01,0,original
+T00457,2026-10-12,Zomato order,Food,Credit Card,EXPENSE,201.0,201.0,2026-10,2026-10-01,0,original
+T00458,2026-10-15,Bakery,Food,UPI,EXPENSE,130.0,130.0,2026-10,2026-10-01,0,original
+T00459,2026-10-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-10,2026-10-01,0,original
+T00460,2026-10-15,Uber ride,Transport,UPI,EXPENSE,102.0,102.0,2026-10,2026-10-01,0,original
+T00461,2026-10-16,Auto fare,Transport,Cash,EXPENSE,71.0,71.0,2026-10,2026-10-01,0,original
+T00462,2026-10-16,Dinner with friends,Food,UPI,EXPENSE,409.0,409.0,2026-10,2026-10-01,0,original
+T00463,2026-10-18,Bowling with friends,Entertainment,UPI,EXPENSE,384.0,384.0,2026-10,2026-10-01,0,original
+T00464,2026-10-18,Chai and snacks,Food,UPI,EXPENSE,81.0,81.0,2026-10,2026-10-01,0,original
+T00465,2026-10-18,Metro card recharge,Transport,UPI,EXPENSE,308.0,308.0,2026-10,2026-10-01,0,original
+T00466,2026-10-18,Pharmacy purchase,Health,Cash,EXPENSE,349.0,349.0,2026-10,2026-10-01,0,original
+T00467,2026-10-18,WiFi broadband,Bills,UPI,EXPENSE,600.0,600.0,2026-10,2026-10-01,0,original
+T00468,2026-10-19,Fruit and vegetables,Food,UPI,EXPENSE,245.0,245.0,2026-10,2026-10-01,0,original
+T00469,2026-10-20,Flipkart order,Shopping,UPI,EXPENSE,767.0,767.0,2026-10,2026-10-01,0,original
+T00470,2026-10-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-10,2026-10-01,0,original
+T00471,2026-10-21,Bakery,Food,UPI,EXPENSE,108.0,108.0,2026-10,2026-10-01,0,original
+T00472,2026-10-21,Chai and snacks,Food,UPI,EXPENSE,336.0,336.0,2026-10,2026-10-01,0,original
+T00473,2026-10-21,Metro card recharge,Transport,UPI,EXPENSE,225.0,225.0,2026-10,2026-10-01,0,original
+T00474,2026-10-21,Ola ride,Transport,UPI,EXPENSE,182.0,182.0,2026-10,2026-10-01,0,original
+T00475,2026-10-21,Swiggy order,Food,UPI,EXPENSE,216.0,216.0,2026-10,2026-10-01,0,original
+T00476,2026-10-21,Uber ride,Transport,Debit Card,EXPENSE,261.0,261.0,2026-10,2026-10-01,0,original
+T00477,2026-10-22,Bus pass top-up,Transport,Cash,EXPENSE,292.0,292.0,2026-10,2026-10-01,0,original
+T00478,2026-10-22,Zomato order,Food,UPI,EXPENSE,259.0,259.0,2026-10,2026-10-01,0,original
+T00479,2026-10-23,Gaming top-up,Entertainment,Cash,EXPENSE,624.0,624.0,2026-10,2026-10-01,0,original
+T00480,2026-10-23,Metro card recharge,Transport,UPI,EXPENSE,102.0,102.0,2026-10,2026-10-01,0,original
+T00481,2026-10-24,Bus pass top-up,Transport,UPI,EXPENSE,283.0,283.0,2026-10,2026-10-01,0,original
+T00482,2026-10-25,Dinner with friends,Food,UPI,EXPENSE,106.0,106.0,2026-10,2026-10-01,0,original
+T00483,2026-10-25,Shoes purchase,Shopping,Debit Card,EXPENSE,986.0,986.0,2026-10,2026-10-01,0,original
+T00484,2026-10-26,Auto fare,Transport,UPI,EXPENSE,315.0,315.0,2026-10,2026-10-01,0,original
+T00485,2026-10-26,Swiggy order,Food,UPI,EXPENSE,344.0,344.0,2026-10,2026-10-01,0,original
+T00486,2026-10-27,Shoes purchase,Shopping,Debit Card,EXPENSE,1539.0,1539.0,2026-10,2026-10-01,0,original
+T00487,2026-10-28,Chai and snacks,Food,Debit Card,EXPENSE,201.0,201.0,2026-10,2026-10-01,0,original
+T00488,2026-10-28,Flipkart order,Shopping,UPI,EXPENSE,2190.0,2190.0,2026-10,2026-10-01,0,original
+T00489,2026-10-30,Uber ride,Transport,Debit Card,EXPENSE,60.0,60.0,2026-10,2026-10-01,0,original
+T00490,2026-10-31,Late night Swiggy order,Food,Debit Card,EXPENSE,358.0,358.0,2026-10,2026-10-01,1,original
+T00491,2026-10-31,Month-end metro recharge,Transport,Debit Card,EXPENSE,200.0,200.0,2026-10,2026-10-01,1,original
+T00492,2026-10-31,Swiggy order,Food,UPI,EXPENSE,94.0,94.0,2026-10,2026-10-01,1,original
+T00493,2026-11-01,Myntra clothes,Shopping,UPI,EXPENSE,458.0,458.0,2026-11,2026-11-01,0,original
+T00494,2026-11-01,Room rent,Rent,Bank Transfer,EXPENSE,8000.0,8000.0,2026-11,2026-11-01,0,original
+T00495,2026-11-01,Swiggy order,Food,UPI,EXPENSE,95.0,95.0,2026-11,2026-11-01,0,original
+T00496,2026-11-02,Flipkart order,Shopping,Cash,EXPENSE,411.0,411.0,2026-11,2026-11-01,0,original
+T00497,2026-11-02,Metro card recharge,Transport,UPI,EXPENSE,271.0,271.0,2026-11,2026-11-01,0,original
+T00498,2026-11-02,Refund - Shoes purchase,Shopping,Debit Card,REFUND,986.0,-986.0,2026-11,2026-11-01,0,original
+T00499,2026-11-03,Zomato order,Food,Cash,EXPENSE,417.0,417.0,2026-11,2026-11-01,0,keyword_rule
+T00500,2026-11-05,Auto fare,Transport,UPI,EXPENSE,142.0,142.0,2026-11,2026-11-01,0,original
+T00501,2026-11-05,Electricity bill,Bills,Cash,EXPENSE,980.0,980.0,2026-11,2026-11-01,0,original
+T00502,2026-11-06,Dinner with friends,Food,Credit Card,EXPENSE,107.0,107.0,2026-11,2026-11-01,0,original
+T00503,2026-11-07,Uber ride,Transport,Credit Card,EXPENSE,199.0,199.0,2026-11,2026-11-01,0,keyword_rule
+T00504,2026-11-09,D-Mart groceries,Food,UPI,EXPENSE,263.0,263.0,2026-11,2026-11-01,0,original
+T00505,2026-11-09,Fruit and vegetables,Food,Cash,EXPENSE,232.0,232.0,2026-11,2026-11-01,0,original
+T00506,2026-11-09,Zomato order,Food,Credit Card,EXPENSE,88.0,88.0,2026-11,2026-11-01,0,original
+T00507,2026-11-10,Canteen lunch,Food,UPI,EXPENSE,349.0,349.0,2026-11,2026-11-01,0,original
+T00508,2026-11-10,Stationery and xerox,Education,UPI,EXPENSE,898.0,898.0,2026-11,2026-11-01,0,original
+T00509,2026-11-11,Canteen lunch,Food,UPI,EXPENSE,69.0,69.0,2026-11,2026-11-01,0,original
+T00510,2026-11-12,Dinner with friends,Food,Cash,EXPENSE,346.0,346.0,2026-11,2026-11-01,0,original
+T00511,2026-11-13,Jio mobile recharge,Bills,Cash,EXPENSE,349.0,349.0,2026-11,2026-11-01,0,original
+T00512,2026-11-13,Ola ride,Transport,UPI,EXPENSE,222.0,222.0,2026-11,2026-11-01,0,original
+T00513,2026-11-13,Uber ride,Transport,UPI,EXPENSE,93.0,93.0,2026-11,2026-11-01,0,original
+T00514,2026-11-15,Netflix subscription,Entertainment,Credit Card,EXPENSE,199.0,199.0,2026-11,2026-11-01,0,original
+T00515,2026-11-15,Uber ride,Transport,Credit Card,EXPENSE,141.0,141.0,2026-11,2026-11-01,0,original
+T00516,2026-11-15,WiFi broadband,Bills,Cash,EXPENSE,600.0,600.0,2026-11,2026-11-01,0,original
+T00517,2026-11-16,Swiggy order,Food,Credit Card,EXPENSE,69.0,69.0,2026-11,2026-11-01,0,original
+T00518,2026-11-17,Auto fare,Transport,Cash,EXPENSE,269.0,269.0,2026-11,2026-11-01,0,original
+T00519,2026-11-17,Dinner with friends,Food,Debit Card,EXPENSE,220.0,220.0,2026-11,2026-11-01,0,original
+T00520,2026-11-17,Myntra clothes,Shopping,UPI,EXPENSE,2340.0,2340.0,2026-11,2026-11-01,0,original
+T00521,2026-11-17,Uber ride,Transport,Cash,EXPENSE,255.0,255.0,2026-11,2026-11-01,0,original
+T00522,2026-11-17,Zomato order,Food,UPI,EXPENSE,341.0,341.0,2026-11,2026-11-01,0,keyword_rule
+T00523,2026-11-20,D-Mart groceries,Food,Cash,EXPENSE,66.0,66.0,2026-11,2026-11-01,0,original
+T00524,2026-11-20,Spotify Premium,Entertainment,Credit Card,EXPENSE,119.0,119.0,2026-11,2026-11-01,0,original
+T00525,2026-11-25,Fruit and vegetables,Food,Debit Card,EXPENSE,202.0,202.0,2026-11,2026-11-01,0,original
+T00526,2026-11-26,Bakery,Food,UPI,EXPENSE,175.0,175.0,2026-11,2026-11-01,0,original
+T00527,2026-11-26,Zomato order,Food,Credit Card,EXPENSE,258.0,258.0,2026-11,2026-11-01,0,original
+T00528,2026-11-28,Canteen lunch,Food,UPI,EXPENSE,186.0,186.0,2026-11,2026-11-01,0,original
+T00529,2026-11-29,Swiggy order,Food,Cash,EXPENSE,81.0,81.0,2026-11,2026-11-01,0,original
+T00530,2026-11-30,Late night Swiggy order,Food,UPI,EXPENSE,376.0,376.0,2026-11,2026-11-01,1,original
+T00531,2026-11-30,Month-end metro recharge,Transport,Debit Card,EXPENSE,200.0,200.0,2026-11,2026-11-01,1,original

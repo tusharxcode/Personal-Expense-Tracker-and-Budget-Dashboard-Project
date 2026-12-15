@@ -1,0 +1,541 @@
+txn_id,txn_date,description,category,amount,payment_method,txn_type
+T00001,2026-01-01,Fruit and vegetables,Food,407.00,UPI,EXPENSE
+T00002,2026-01-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00003,2026-01-03,Dinner with friends,Food,359.00,Credit Card,EXPENSE
+T00004,2026-01-04,D-Mart groceries,Food,110.00,Debit Card,EXPENSE
+T00005,2026-01-05,Bus pass top-up,Transport,274.00,Credit Card,EXPENSE
+T00006,2026-01-05,D-Mart groceries,Food,72.00,Cash,EXPENSE
+T00007,2026-01-05,Electricity bill,Bills,1027.00,Credit Card,EXPENSE
+T00008,2026-01-07,Dinner with friends,Food,188.00,UPI,EXPENSE
+T00009,2026-01-08,Swiggy order,FOOD,374.00,UPI,EXPENSE
+T00010,2026-01-08,Udemy course,Education,1371.00,UPI,EXPENSE
+T00011,2026-01-09,Auto fare,Transport,278.00,Credit Card,EXPENSE
+T00012,2026-01-09,Dinner with friends,Food,348.00,Debit Card,EXPENSE
+T00013,2026-01-10,Metro card recharge,Transport,44.00,UPI,EXPENSE
+T00014,2026-01-11,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00015,2026-01-12,Bakery,Food,296.00,Debit Card,EXPENSE
+T00016,2026-01-15,Fruit and vegetables,Food,339.00,UPI,EXPENSE
+T00017,2026-01-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00018,2026-01-15,Uber ride,Transport,264.00,Cash,EXPENSE
+T00019,2026-01-16,Canteen lunch,Food,306.00,UPI,EXPENSE
+T00020,2026-01-16,Zomato order,Food,277.00,Credit Card,EXPENSE
+T00021,2026-01-17,Swiggy order,Food,354.00,UPI,EXPENSE
+T00022,2026-01-17,Zomato order,Food,234.00,UPI,EXPENSE
+T00023,2026-01-17,Zomato order,Food,378.00,Debit Card,EXPENSE
+T00024,2026-01-18,D-Mart groceries,Food,207.00,Debit Card,EXPENSE
+T00025,2026-01-18,Dinner with friends,Food,402.00,UPI,EXPENSE
+T00026,2026-01-18,Fruit and vegetables,Food,265.00,Debit Card,EXPENSE
+T00027,2026-01-18,WiFi broadband,Bills,600.00,Credit Card,EXPENSE
+T00028,2026-01-19,Udemy course,Education,"Rs. 1,349.00",UPI,EXPENSE
+T00029,2026-01-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00030,2026-01-22,Uber ride,,188.00,UPI,EXPENSE
+T00031,2026-01-23,Bus pass top-up,Transport,172.00,Debit Card,EXPENSE
+T00032,2026-01-25,Auto fare,Transport,262.00,Credit Card,EXPENSE
+T00033,2026-01-25,Canteen lunch,Food,85.00,Cash,EXPENSE
+T00034,26-01-2026,Fruit and vegetables,Food,263.00,Credit Card,EXPENSE
+T00035,2026-01-27,Fruit and vegetables,Food,360.00,Debit Card,EXPENSE
+T00036,2026-01-28,Doctor consultation,Health,299.00,Debit Card,EXPENSE
+T00037,2026-01-28,Zomato order,Food,380.00,Cash,EXPENSE
+T00038,2026-01-29,Shoes purchase,Shopping,1158.00,UPI,EXPENSE
+T00039,2026-01-30,Auto fare,Transport,224.00,UPI,EXPENSE
+T00040,2026-01-30,Bakery,Food,252.00,Cash,EXPENSE
+T00041,2026-01-30,Ola ride,Transport,257.00,Cash,EXPENSE
+T00042,2026-01-30,Pharmacy purchase,Health,244.00,UPI,EXPENSE
+T00043,2026-01-31,Amazon order,Shopping,1728.00,UPI,EXPENSE
+T00044,2026-01-31,Late night Swiggy order,Food,429.00,UPI,EXPENSE
+T00045,2026-01-31,Month-end metro recharge,Transport,200.00,Cash,EXPENSE
+T00046,2026-01-31,Myntra clothes,Shopping,1899.00,Debit Card,EXPENSE
+T00047,2026-02-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00048,2026-02-02,Chai and snacks,Food,391.00,UPI,EXPENSE
+T00049,2026-02-02,Flipkart order,Shopping,1879.00,UPI,EXPENSE
+T00050,2026-02-02,Refund - Myntra clothes,Shopping,1899.00,Credit Card,REFUND
+T00051,2026-02-02,Swiggy order,Food,291.00,Cash,EXPENSE
+T00052,2026-02-03,Auto fare,Transport,209.00,Debit Card,EXPENSE
+T00053,2026-02-04,Auto fare,Transport,127.00,UPI,EXPENSE
+T00054,2026-02-04,Bus pass top-up,Transport,183.00,Credit Card,EXPENSE
+T00055,2026-02-04,Dinner with friends,Food,97.00,UPI,EXPENSE
+T00056,2026-02-05,Chai and snacks,Food,302.00,Credit Card,EXPENSE
+T00057,2026-02-05,Chai and snacks,Food,324.00,UPI,EXPENSE
+T00058,2026-02-05,D-Mart groceries,Food,103.00,Debit Card,EXPENSE
+T00059,2026-02-06,Canteen lunch,Food,259.00,UPI,EXPENSE
+T00060,2026-02-07,Fruit and vegetables,,407.00,UPI,EXPENSE
+T00061,2026-02-09,Fruit and vegetables,Food,314.00,Debit Card,EXPENSE
+T00062,2026-02-09,Headphones accessory,Shopping,2114.00,UPI,EXPENSE
+T00063,2026-02-10,Bus pass top-up,Transport,177.00,Cash,EXPENSE
+T00064,2026-02-10,Canteen lunch,Food,236.00,UPI,EXPENSE
+T00065,2026-02-10,Dinner with friends,Food,259.00,UPI,EXPENSE
+T00066,2026-02-10,Electricity bill,Bills,1065.00,UPI,EXPENSE
+T00067,2026-02-10,Fruit and vegetables,Food,₹150.00,UPI,EXPENSE
+T00068,2026-02-11,Fruit and vegetables,Food,366.00,UPI,EXPENSE
+T00069,2026-02-11,Gaming top-up,Entertainment,383.00,UPI,EXPENSE
+T00070,2026-02-11,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00071,2026-02-14,Dinner with friends,Food,100.00,Debit Card,EXPENSE
+T00072,2026-02-14,Online exam fee,Education,948.00,UPI,EXPENSE
+T00073,2026-02-15,Bakery,Food,122.00,Debit Card,EXPENSE
+T00074,2026-02-15,Canteen lunch,Food,138.00,Credit Card,EXPENSE
+T00075,2026-02-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00076,2026-02-16,Auto fare,Transport,101.00,Credit Card,EXPENSE
+T00077,2026-02-16,Bakery,Food,409.00,UPI,EXPENSE
+T00078,2026-02-17,Chai and snacks,Food,252.00,UPI,EXPENSE
+T00079,2026-02-17,Chai and snacks,Food,282.00,Credit Card,EXPENSE
+T00080,2026-02-18,Ola ride,Transport,53.00,UPI,EXPENSE
+T00081,2026-02-18,Ola ride,Transport,91.00,UPI,EXPENSE
+T00082,2026-02-18,WiFi broadband,Bills,600.00,Cash,EXPENSE
+T00083,2026-02-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00084,2026-02-21,Amazon order,Shopping,1437.00,UPI,EXPENSE
+T00085,2026-02-22,Bus pass top-up,Transport,315.00,UPI,EXPENSE
+T00086,2026-02-22,Canteen lunch,Food,129.00,Credit Card,EXPENSE
+T00087,2026-02-22,Zomato order,Food,340.00,Debit Card,EXPENSE
+T00088,2026-02-25,Bus pass top-up,Transport,149.00,Credit Card,EXPENSE
+T00089,2026-02-25,Swiggy order,Food,73.00,Credit Card,EXPENSE
+T00090,2026-02-26,Bus pass top-up,Transport,180.00,UPI,EXPENSE
+T00091,2026-02-26,Refund - Amazon order,Shopping,1437.00,UPI,REFUND
+T00092,2026-02-27,Bakery,Food,390.00,UPI,EXPENSE
+T00093,2026-02-28,Late night Swiggy order,Food,179.00,UPI,EXPENSE
+T00094,2026-02-28,Month-end metro recharge,Transport,200.00,UPI,EXPENSE
+T00095,2026-02-28,Ola ride,Transport,158.00,UPI,EXPENSE
+T00096,2026-02-28,Ola ride,Transport,220.00,Credit Card,EXPENSE
+T00097,2026-03-01,Room rent,Rent,"Rs. 8,000.00",Bank Transfer,EXPENSE
+T00098,2026-03-02,Auto fare,,234.00,Credit Card,EXPENSE
+T00099,2026-03-02,D-Mart groceries,Food,234.00,Cash,EXPENSE
+T00100,2026-03-04,Uber ride,Transport,112.00,Cash,EXPENSE
+T00101,2026-03-05,Bakery,Food,365.00,Cash,EXPENSE
+T00102,2026-03-05,Electricity bill,Bills,1017.00,UPI,EXPENSE
+T00103,2026-03-05,Pharmacy purchase,Health,179.00,UPI,EXPENSE
+T00104,2026-03-06,Movie tickets,Entertainment,341.00,UPI,EXPENSE
+T00105,2026-03-07,Swiggy order,Food,117.00,UPI,EXPENSE
+T00106,2026-03-08,Swiggy order,Food,68.00,UPI,EXPENSE
+T00107,2026-03-09,Ola ride,Transport,91.00,UPI,EXPENSE
+T00108,2026-03-10,Metro card recharge,Transport,319.00,Cash,EXPENSE
+T00430,2026-09-27,Canteen lunch,Food,330.00,Debit Card,EXPENSE
+T00109,2026-03-10,Metro card recharge,Transport,108.00,Debit Card,EXPENSE
+T00110,2026-03-10,Uber ride,Transport,137.00,UPI,EXPENSE
+T00111,2026-03-11,Chai and snacks,Food,251.00,UPI,EXPENSE
+T00112,2026-03-11,Jio mobile recharge,Bills,349.00,Cash,EXPENSE
+T00113,2026-03-11,Swiggy order,Food,337.00,UPI,EXPENSE
+T00114,2026-03-12,Chai and snacks,Food,347.00,UPI,EXPENSE
+T00115,13-03-2026,Dinner with friends,Food,182.00,Debit Card,EXPENSE
+T00116,2026-03-13,Metro card recharge,Transport,320.00,UPI,EXPENSE
+T00117,2026-03-14,Ola ride,Transport,288.00,UPI,EXPENSE
+T00118,2026-03-14,Uber ride,Transport,128.00,UPI,EXPENSE
+T00119,2026-03-14,Zomato order,Food,411.00,UPI,EXPENSE
+T00120,2026-03-15,Fruit and vegetables,Food,340.00,Debit Card,EXPENSE
+T00121,2026-03-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00122,2026-03-16,Bowling with friends,Entertainment,432.00,Credit Card,EXPENSE
+T00104,2026-03-06,Movie tickets,Entertainment,341.00,UPI,EXPENSE
+T00123,2026-03-16,Swiggy order,Food,173.00,Cash,EXPENSE
+T00124,2026-03-17,Bakery,Food,88.00,Cash,EXPENSE
+T00125,2026-03-17,Canteen lunch,Food,264.00,Cash,EXPENSE
+T00126,2026-03-17,Dental check-up,Health,871.00,Cash,EXPENSE
+T00127,2026-03-17,WiFi broadband,Bills,600.00,UPI,EXPENSE
+T00128,2026-03-18,Fruit and vegetables,Food,273.00,UPI,EXPENSE
+T00129,2026-03-18,Ola ride,Transport,197.00,Credit Card,EXPENSE
+T00130,2026-03-18,Swiggy order,Food,398.00,Cash,EXPENSE
+T00131,2026-03-19,Canteen lunch,Food,242.00,Debit Card,EXPENSE
+T00132,2026-03-19,Zomato order,Food,151.00,Credit Card,EXPENSE
+T00133,2026-03-20,Chai and snacks,Food,364.00,Debit Card,EXPENSE
+T00134,2026-03-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00135,2026-03-20,Swiggy order,Food,266.00,UPI,EXPENSE
+T00136,2026-03-20,Zomato order,Food,120.00,UPI,EXPENSE
+T00137,2026-03-21,D-Mart groceries,Food,74.00,Debit Card,EXPENSE
+T00525,2026-11-25,Fruit and vegetables,Food,202.00,Debit Card,EXPENSE
+T00138,2026-03-22,Chai and snacks,Food,124.00,UPI,EXPENSE
+T00139,2026-03-23,Bakery,Food,208.00,Cash,EXPENSE
+T00140,2026-03-23,Dinner with friends,Food,72.00,UPI,EXPENSE
+T00141,2026-03-24,Amazon order,Shopping,2135.00,Credit Card,EXPENSE
+T00142,2026-03-27,Online exam fee,Education,230.00,UPI,EXPENSE
+T00143,2026-03-27,Swiggy order,Food,381.00,UPI,EXPENSE
+T00144,2026-03-28,D-Mart groceries,Food,259.00,UPI,EXPENSE
+T00145,2026-03-28,Refund - Amazon order,Shopping,2135.00,Credit Card,REFUND
+T00146,2026-03-29,D-Mart groceries,Food,156.00,UPI,EXPENSE
+T00147,2026-03-29,Metro card recharge,Transport,191.00,Credit Card,EXPENSE
+T00148,2026-03-30,Dinner with friends,Food,190.00,UPI,EXPENSE
+T00149,2026-03-31,Bakery,Food,89.00,Cash,EXPENSE
+T00150,2026-03-31,Bakery,Food,130.00,Cash,EXPENSE
+T00151,2026-03-31,Bus pass top-up,Transport,120.00,Credit Card,EXPENSE
+T00152,2026-03-31,Late night Swiggy order,Food,304.00,UPI,EXPENSE
+T00153,2026-03-31,Metro card recharge,Transport,307.00,Cash,EXPENSE
+T00154,2026-03-31,Month-end metro recharge,Transport,200.00,Credit Card,EXPENSE
+T00155,2026-03-31,Zomato order,Food,212.00,Debit Card,EXPENSE
+T00156,2026-04-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00157,2026-04-02,Ola ride,Transport,101.00,Cash,EXPENSE
+T00158,2026-04-03,Zomato order,Food,104.00,Debit Card,EXPENSE
+T00159,2026-04-04,Ola ride,Transport,208.00,UPI,EXPENSE
+T00160,2026-04-04,Zomato order,Food,255.00,UPI,EXPENSE
+T00161,2026-04-05,Zomato order,Food,197.00,UPI,EXPENSE
+T00162,2026-04-06,Chai and snacks,Food,297.00,UPI,EXPENSE
+T00163,2026-04-06,Electricity bill,Bills,1313.00,Credit Card,EXPENSE
+T00164,2026-04-06,Uber ride,Transport,176.00,Credit Card,EXPENSE
+T00165,2026-04-07,Auto fare,Transport,220.00,Cash,EXPENSE
+T00166,2026-04-07,Headphones accessory,Shopping,1778.00,UPI,EXPENSE
+T00167,2026-04-08,Canteen lunch,Food,226.00,Debit Card,EXPENSE
+T00168,2026-04-09,Bus pass top-up,Transport,229.00,UPI,EXPENSE
+T00169,2026-04-11,Dinner with friends,Food,232.00,UPI,EXPENSE
+T00170,2026-04-11,Uber ride,Transport,244.00,Cash,EXPENSE
+T00171,2026-04-11,Zomato order,Food,223.00,UPI,EXPENSE
+T00172,2026-04-12,Fruit and vegetables,Food,315.00,UPI,EXPENSE
+T00173,2026-04-12,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00174,2026-04-13,Swiggy order, Food,341.00,Cash,EXPENSE
+T00175,2026-04-14,Pharmacy purchase,Health,339.00,Credit Card,EXPENSE
+T00176,2026-04-15,Canteen lunch,Food,280.00,UPI,EXPENSE
+T00177,2026-04-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00178,2026-04-15,WiFi broadband,Bills,600.00,UPI,EXPENSE
+T00179,2026-04-17,Bakery,Food,225.00,Cash,EXPENSE
+T00180,2026-04-18,Chai and snacks,Food,243.00,Cash,EXPENSE
+T00181,2026-04-18,D-Mart groceries,Food,179.00,UPI,EXPENSE
+T00182,2026-04-18,Ola ride,Transport,315.00,UPI,EXPENSE
+T00183,2026-04-19,Bus pass top-up,Transport,252.00,Debit Card,EXPENSE
+T00184,2026-04-19,Fruit and vegetables,Food,384.00,Debit Card,EXPENSE
+T00185,2026-04-20,D-Mart groceries,Food,391.00,UPI,EXPENSE
+T00186,2026-04-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00187,2026-04-22,Fruit and vegetables,Food,266.00,UPI,EXPENSE
+T00188,2026-04-23,Flipkart order,Shopping,572.00,Credit Card,EXPENSE
+T00189,2026-04-23,Gaming top-up,Entertainment,305.00,UPI,EXPENSE
+T00190,2026-04-23,Metro card recharge,transport,106.00,UPI,EXPENSE
+T00191,2026-04-25,Auto fare,transport,319.00,Credit Card,EXPENSE
+T00192,2026-04-25,D-Mart groceries,Food,195.00,Cash,EXPENSE
+T00193,2026-04-25,Ola ride,Transport,274.00,Credit Card,EXPENSE
+T00194,2026-04-27,Dinner with friends,Food,168.00,UPI,EXPENSE
+T00195,2026-04-27,Fruit and vegetables,Food,359.00,UPI,EXPENSE
+T00196,2026-04-27,Fruit and vegetables,Food,194.00,UPI,EXPENSE
+T00197,2026-04-28,Auto fare,Transport,213.00,UPI,EXPENSE
+T00198,2026-04-28,Bakery,Food,239.00,Debit Card,EXPENSE
+T00199,2026-04-28,Metro card recharge,Transport,207.00,UPI,EXPENSE
+T00200,2026-04-30,Late night Swiggy order,Food,324.00,UPI,EXPENSE
+T00201,2026-04-30,Month-end metro recharge,Transport,200.00,UPI,EXPENSE
+T00202,2026-04-30,Textbook purchase,Education,1447.00,Cash,EXPENSE
+T00203,2026-05-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00204,2026-05-01,Uber ride,Transport,88.00,UPI,EXPENSE
+T00205,2026-05-02,Ola ride,Transport,118.00,Debit Card,EXPENSE
+T00206,2026-05-03,Bakery,Food,310.00,UPI,EXPENSE
+T00207,2026-05-03,Canteen lunch,Food,191.00,Credit Card,EXPENSE
+T00208,2026-05-05,Bus pass top-up,Transport,60.00,Debit Card,EXPENSE
+T00209,2026-05-06,Headphones accessory,Shopping,791.00,UPI,EXPENSE
+T00210,2026-05-07,Bakery,Food,200.00,Credit Card,EXPENSE
+T00211,2026-05-07,Electricity bill,Bills,1321.00,Debit Card,EXPENSE
+T00212,2026-05-07,Online exam fee,Education,424.00,Credit Card,EXPENSE
+T00213,2026-05-08,Chai and snacks,Food,279.00,Credit Card,EXPENSE
+T00214,2026-05-09,Bus pass top-up,Transport,222.00,UPI,EXPENSE
+T00215,2026-05-13,Chai and snacks,Food,137.00,Credit Card,EXPENSE
+T00216,2026-05-13,Jio mobile recharge,Bills,349.00,Debit Card,EXPENSE
+T00217,2026-05-14,Shoes purchase,Shopping,808.00,UPI,EXPENSE
+T00218,2026-05-15,Auto fare,Transport,119.00,UPI,EXPENSE
+T00219,2026-05-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00220,2026-05-15,Ola ride,Transport,135.00,Cash,EXPENSE
+T00221,2026-05-16,Bakery,Food,189.00,Debit Card,EXPENSE
+T00222,2026-05-16,Refund - Shoes purchase,Shopping,808.00,UPI,REFUND
+T00223,2026-05-17,Dinner with friends,Food,382.00,UPI,EXPENSE
+T00224,2026-05-17,Metro card recharge,Transport,317.00,UPI,EXPENSE
+T00225,2026-05-17,WiFi broadband,Bills,600.00,UPI,EXPENSE
+T00226,2026-05-18,Bakery,Food,246.00,Cash,EXPENSE
+T00227,2026-05-18,Canteen lunch,Food,133.00,UPI,EXPENSE
+T00228,2026-05-19,Swiggy order,Food,270.00,UPI,EXPENSE
+T00229,2026-05-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00230,2026-05-21,Bus pass top-up,Transport,290.00,Credit Card,EXPENSE
+T00231,2026-05-21,Fruit and vegetables,Food,128.00,UPI,EXPENSE
+T00232,2026-05-22,Bakery,Food,244.00,UPI,EXPENSE
+T00233,2026-05-24,D-Mart groceries,Food,307.00,Credit Card,EXPENSE
+T00234,2026-05-26,D-Mart groceries,Food,310.00,UPI,EXPENSE
+T00235,2026-05-26,Metro card recharge,Transport,131.00,UPI,EXPENSE
+T00236,2026-05-26,Swiggy order,Food,401.00,UPI,EXPENSE
+T00237,2026-05-27,Dinner with friends,Food,215.00,UPI,EXPENSE
+T00238,2026-05-28,Canteen lunch,Food,323.00,UPI,EXPENSE
+T00239,2026-05-28,Flipkart order,Shopping,1073.00,UPI,EXPENSE
+T00240,2026-05-28,Textbook purchase,Education,966.00,Debit Card,EXPENSE
+T00241,2026-05-30,Chai and snacks,Food,74.00,Debit Card,EXPENSE
+T00242,2026-05-31,Late night Swiggy order,Food,335.00,Cash,EXPENSE
+T00243,2026-05-31,Month-end metro recharge,Transport,200.00,UPI,EXPENSE
+T00244,2026-05-31,Uber ride,Transport,193.00,UPI,EXPENSE
+T00245,2026-06-01,Canteen lunch,Food,391.00,Cash,EXPENSE
+T00246,2026-06-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00247,2026-06-01,Swiggy order,Food,96.00,Credit Card,EXPENSE
+T00248,2026-06-02,Bus pass top-up,Transport,278.00,UPI,EXPENSE
+T00249,2026-06-02,Metro card recharge,Transport,126.00,Credit Card,EXPENSE
+T00250,2026-06-02,Zomato order,Food,362.00,UPI,EXPENSE
+T00251,2026-06-03,Canteen lunch,Food,333.00,UPI,EXPENSE
+T00252,2026-06-03,Fruit and vegetables,Food,299.00,UPI,EXPENSE
+T00253,2026-06-03,Fruit and vegetables,Food,348.00,UPI,EXPENSE
+T00254,2026-06-04,Bus pass top-up,Transport,228.00,UPI,EXPENSE
+T00255,2026-06-05,D-Mart groceries,Food,301.00,UPI,EXPENSE
+T00256,2026-06-05,Swiggy order,Food,₹113.00,Debit Card,EXPENSE
+T00257,2026-06-07,Dinner with friends,Food,156.00,Debit Card,EXPENSE
+T00258,2026-06-07,Electricity bill,Bills,1344.00,Cash,EXPENSE
+T00259,2026-06-09,Auto fare,Transport,53.00,UPI,EXPENSE
+T00260,2026-06-09,Metro card recharge,Transport,83.00,UPI,EXPENSE
+T00261,2026-06-10,Ola ride,Transport,306.00,UPI,EXPENSE
+T00262,2026-06-11,Fruit and vegetables,Food,413.00,UPI,EXPENSE
+T00263,2026-06-12,Canteen lunch,Food,118.00,UPI,EXPENSE
+T00264,2026-06-12,Dinner with friends,Food,64.00,Debit Card,EXPENSE
+T00265,2026-06-13,Auto fare,Transport,311.00,UPI,EXPENSE
+T00266,2026-06-13,Chai and snacks,Food,323.00,UPI,EXPENSE
+T00267,13-06-2026,Fruit and vegetables,Food,374.00,Debit Card,EXPENSE
+T00268,2026-06-13,Swiggy order,Food,417.00,Cash,EXPENSE
+T00269,2026-06-13,Uber ride,Transport,94.00,Debit Card,EXPENSE
+T00270,2026-06-13,Uber ride,Transport,165.00,UPI,EXPENSE
+T00271,2026-06-14,Jio mobile recharge,Bills,349.00,Credit Card,EXPENSE
+T00272,2026-06-14,Swiggy order,Food,310.00,UPI,EXPENSE
+T00273,2026-06-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00274,2026-06-16,Canteen lunch,Food,115.00,UPI,EXPENSE
+T00275,2026-06-16,Ola ride,Transport,236.00,Cash,EXPENSE
+T00276,2026-06-17,Fruit and vegetables,Food,199.00,UPI,EXPENSE
+T00277,2026-06-17,Zomato order,Food,231.00,Cash,EXPENSE
+T00278,2026-06-18,Bakery,Food,190.00,Cash,EXPENSE
+T00279,2026-06-18,Chai and snacks,Food,243.00,Debit Card,EXPENSE
+T00280,2026-06-18,Swiggy order,,138.00,UPI,EXPENSE
+T00281,2026-06-18,WiFi broadband,Bills,600.00,UPI,EXPENSE
+T00282,2026-06-18,Zomato order,Food,201.00,UPI,EXPENSE
+T00283,2026-06-19,Uber ride,Transport,127.00,Debit Card,EXPENSE
+T00284,2026-06-20,Bus pass top-up,Transport,125.00,Credit Card,EXPENSE
+T00285,2026-06-20,Canteen lunch,Food,284.00,UPI,EXPENSE
+T00286,2026-06-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00287,2026-06-21,Textbook purchase,Education,196.00,UPI,EXPENSE
+T00288,2026-06-22,Movie tickets,Entertainment,432.00,Cash,EXPENSE
+T00289,2026-06-24,Chai and snacks,,119.00,UPI,EXPENSE
+T00290,2026-06-25,Zomato order,Food,361.00,Debit Card,EXPENSE
+T00291,2026-06-26,D-Mart groceries,Food,207.00,Cash,EXPENSE
+T00292,2026-06-26,Movie tickets,Entertainment,479.00,Credit Card,EXPENSE
+T00293,2026-06-27,Dental check-up,Health,795.00,UPI,EXPENSE
+T00294,2026-06-30,Amazon order,Shopping,847.00,Cash,EXPENSE
+T00295,2026-06-30,Late night Swiggy order,Food,196.00,UPI,EXPENSE
+T00296,2026-06-30,Month-end metro recharge,Transport,200.00,Cash,EXPENSE
+T00126,2026-03-17,Dental check-up,Health,871.00,Cash,EXPENSE
+T00297,2026-07-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00298,2026-07-02,Swiggy order,Food,271.00,Debit Card,EXPENSE
+T00299,2026-07-03,Canteen lunch,Food,340.00,Cash,EXPENSE
+T00300,2026-07-03,Ola ride,Transport,42.00,Credit Card,EXPENSE
+T00301,2026-07-03,Refund - Amazon order,Shopping,847.00,Cash,REFUND
+T00302,2026-07-04,Ola ride,Transport,281.00,UPI,EXPENSE
+T00303,2026-07-04,Uber ride,Transport,156.00,UPI,EXPENSE
+T00304,2026-07-05,Bakery,Food,149.00,Debit Card,EXPENSE
+T00305,2026-07-05,Electricity bill,Bills,985.00,UPI,EXPENSE
+T00306,2026-07-06,Chai and snacks,,318.00,UPI,EXPENSE
+T00307,2026-07-06,Fruit and vegetables,Food,107.00,UPI,EXPENSE
+T00308,2026-07-08,Zomato order,Food,253.00,UPI,EXPENSE
+T00309,2026-07-09,Shoes purchase,Shopping,1914.00,Credit Card,EXPENSE
+T00310,2026-07-11,Bakery,Food,102.00,Cash,EXPENSE
+T00311,2026-07-11,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00312,2026-07-11,Ola ride,Transport,274.00,Credit Card,EXPENSE
+T00313,2026-07-12,Zomato order,Food,126.00,Credit Card,EXPENSE
+T00314,2026-07-13,D-Mart groceries,Food,390.00,Cash,EXPENSE
+T00315,2026-07-13,Fruit and vegetables,Food,104.00,UPI,EXPENSE
+T00316,2026-07-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00317,2026-07-15,Uber ride,Transport,237.00,UPI,EXPENSE
+T00318,2026-07-15,WiFi broadband,Bills,600.00,Debit Card,EXPENSE
+T00319,2026-07-16,Concert pass,Entertainment,690.00,UPI,EXPENSE
+T00320,16-07-2026,Dinner with friends,Food,403.00,Credit Card,EXPENSE
+T00321,2026-07-17,Chai and snacks,Food,313.00,UPI,EXPENSE
+T00322,2026-07-17,Metro card recharge,Transport,115.00,Debit Card,EXPENSE
+T00323,2026-07-18,Bakery,Food,176.00,Credit Card,EXPENSE
+T00324,2026-07-18,Zomato order,Food,285.00,Cash,EXPENSE
+T00325,2026-07-18,Zomato order,Food,131.00,UPI,EXPENSE
+T00326,2026-07-20,Bus pass top-up,Transport,284.00,UPI,EXPENSE
+T00327,2026-07-20,Canteen lunch,Food,147.00,UPI,EXPENSE
+T00328,2026-07-20,Metro card recharge,Transport,117.00,Debit Card,EXPENSE
+T00329,2026-07-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00330,2026-07-20,Udemy course,Education,518.00,UPI,EXPENSE
+T00331,2026-07-21,Uber ride,,267.00,Credit Card,EXPENSE
+T00332,2026-07-22,Bus pass top-up,Transport,131.00,UPI,EXPENSE
+T00333,2026-07-22,Swiggy order,Food,392.00,UPI,EXPENSE
+T00334,2026-07-24,Bus pass top-up,Transport,45.00,UPI,EXPENSE
+T00335,2026-07-25,Shoes purchase,Shopping,1890.00,UPI,EXPENSE
+T00336,2026-07-27,Dinner with friends,Food,105.00,Cash,EXPENSE
+T00337,2026-07-28,Chai and snacks,Food,302.00,Cash,EXPENSE
+T00338,2026-07-31,D-Mart groceries,Food,364.00,Cash,EXPENSE
+T00339,2026-07-31,Late night Swiggy order,Food,300.00,Cash,EXPENSE
+T00340,2026-07-31,Metro card recharge,Transport,50.00,Debit Card,EXPENSE
+T00341,2026-07-31,Month-end metro recharge,Transport,200.00,Debit Card,EXPENSE
+T00342,2026-08-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00343,2026-08-03,Movie tickets,Entertainment,601.00,Debit Card,EXPENSE
+T00344,2026-08-03,Uber ride,Transport,99.00,UPI,EXPENSE
+T00345,2026-08-04,Uber ride,Transport,214.00,Cash,EXPENSE
+T00346,2026-08-05,Auto fare,Transport,251.00,UPI,EXPENSE
+T00347,2026-08-05,Fruit and vegetables,Food,252.00,Cash,EXPENSE
+T00348,2026-08-05,Shoes purchase,Shopping,1354.00,UPI,EXPENSE
+T00349,2026-08-06,Electricity bill,Bills,1380.00,UPI,EXPENSE
+T00350,2026-08-06,Uber ride,Transport,84.00,UPI,EXPENSE
+T00351,2026-08-07,Canteen lunch,Food,311.00,Credit Card,EXPENSE
+T00352,2026-08-07,Metro card recharge,Transport,55.00,Credit Card,EXPENSE
+T00353,2026-08-08,Metro card recharge,Transport,199.00,UPI,EXPENSE
+T00354,2026-08-10,Dinner with friends,Food,415.00,UPI,EXPENSE
+T00355,2026-08-11,D-Mart groceries,Food,271.00,UPI,EXPENSE
+T00356,2026-08-12,Bus pass top-up,Transport,90.00,Debit Card,EXPENSE
+T00357,2026-08-12,Fruit and vegetables,Food,184.00,UPI,EXPENSE
+T00358,2026-08-12,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00359,2026-08-13,Chai and snacks,Food,375.00,Credit Card,EXPENSE
+T00360,2026-08-13,Uber ride,Transport,274.00,Credit Card,EXPENSE
+T00361,2026-08-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00362,2026-08-15,Textbook purchase,Education,819.00,Cash,EXPENSE
+T00363,2026-08-16,Ola ride,Transport,262.00,Credit Card,EXPENSE
+T00364,2026-08-16,Swiggy order,Food,373.00,UPI,EXPENSE
+T00365,2026-08-16,WiFi broadband,Bills,600.00,Debit Card,EXPENSE
+T00366,2026-08-17,Bakery,Food,239.00,Debit Card,EXPENSE
+T00367,2026-08-17,Chai and snacks,Food,66.00,Debit Card,EXPENSE
+T00368,2026-08-17,D-Mart groceries,Food,79.00,Cash,EXPENSE
+T00369,2026-08-17,Dinner with friends,Food,258.00,Credit Card,EXPENSE
+T00370,2026-08-19,Dinner with friends,Food,242.00,Cash,EXPENSE
+T00371,2026-08-20,Bakery,Food,₹390.00,Credit Card,EXPENSE
+T00372,2026-08-20,Chai and snacks,Food,213.00,UPI,EXPENSE
+T00373,2026-08-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00374,2026-08-21,Uber ride,Transport,137.00,Credit Card,EXPENSE
+T00375,2026-08-23,D-Mart groceries,Food,400.00,Credit Card,EXPENSE
+T00376,2026-08-24,Swiggy order,Food,365.00,Credit Card,EXPENSE
+T00377,2026-08-26,Bowling with friends,Entertainment,635.00,UPI,EXPENSE
+T00378,2026-08-28,Auto fare,Transport,214.00,Credit Card,EXPENSE
+T00379,2026-08-28,Dinner with friends,Food,403.00,Credit Card,EXPENSE
+T00380,2026-08-28,Swiggy order,Food,114.00,UPI,EXPENSE
+T00381,2026-08-29,Bakery,Food,184.00,Credit Card,EXPENSE
+T00382,2026-08-29,Pharmacy purchase,Health,602.00,Debit Card,EXPENSE
+T00383,2026-08-31,Late night Swiggy order,Food,200.00,UPI,EXPENSE
+T00384,2026-08-31,Month-end metro recharge,Transport,200.00,Debit Card,EXPENSE
+T00385,2026-09-01,Bakery,Food,271.00,Debit Card,EXPENSE
+T00386,2026-09-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00387,2026-09-02,Swiggy order,Food,210.00,Credit Card,EXPENSE
+T00388,2026-09-03,D-Mart groceries,Food,223.00,Debit Card,EXPENSE
+T00389,2026-09-04,Auto fare,,157.00,UPI,EXPENSE
+T00390,2026-09-04,Chai and snacks,Food,60.00,UPI,EXPENSE
+T00391,2026-09-05,Metro card recharge,Transport,314.00,UPI,EXPENSE
+T00392,2026-09-06,Electricity bill,Bills,"Rs. 1,138.00",Cash,EXPENSE
+T00393,2026-09-06,Uber ride,Transport,227.00,Credit Card,EXPENSE
+T00394,2026-09-07,Doctor consultation,Health,623.00,Credit Card,EXPENSE
+T00395,2026-09-07,Online exam fee,Education,426.00,Cash,EXPENSE
+T00396,2026-09-07,Uber ride,Transport,79.00,UPI,EXPENSE
+T00397,2026-09-09,Fruit and vegetables,Food,208.00,Debit Card,EXPENSE
+T00398,09-09-2026,Swiggy order,Food,344.00,Credit Card,EXPENSE
+T00399,2026-09-11,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00400,2026-09-12,Canteen lunch,Food,65.00,UPI,EXPENSE
+T00401,2026-09-12,Dinner with friends,Food,408.00,Debit Card,EXPENSE
+T00402,2026-09-12,Swiggy order,Food,242.00,Debit Card,EXPENSE
+T00403,2026-09-12,Zomato order,Food,270.00,Cash,EXPENSE
+T00404,2026-09-13,Dinner with friends,Food,373.00,Debit Card,EXPENSE
+T00405,2026-09-14,D-Mart groceries,Food,256.00,UPI,EXPENSE
+T00406,2026-09-14,Metro card recharge,Transport,265.00,UPI,EXPENSE
+T00407,2026-09-15,Bus pass top-up,Transport,52.00,UPI,EXPENSE
+T00408,2026-09-15,Myntra clothes,Shopping,2006.00,UPI,EXPENSE
+T00409,2026-09-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00410,2026-09-16,WiFi broadband,Bills,600.00,Debit Card,EXPENSE
+T00411,2026-09-18,Auto fare,Transport,92.00,Cash,EXPENSE
+T00412,2026-09-18,Swiggy order,Food,119.00,UPI,EXPENSE
+T00413,2026-09-19,Auto fare,Transport,58.00,UPI,EXPENSE
+T00414,2026-09-19,Bakery,Food,351.00,Debit Card,EXPENSE
+T00415,2026-09-19,Shoes purchase,Shopping,2082.00,Debit Card,EXPENSE
+T00416,2026-09-20,Auto fare,Transport,64.00,UPI,EXPENSE
+T00417,2026-09-20,Bakery,Food,416.00,UPI,EXPENSE
+T00418,2026-09-20,Bus pass top-up,Transport,304.00,Cash,EXPENSE
+T00419,2026-09-20,D-Mart groceries,Food,192.00,Debit Card,EXPENSE
+T00420,2026-09-20,Dinner with friends,Food,405.00,UPI,EXPENSE
+T00421,2026-09-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00422,2026-09-20,Uber ride,Transport,188.00,UPI,EXPENSE
+T00423,2026-09-23,Metro card recharge,Transport,41.00,UPI,EXPENSE
+T00424,2026-09-23,Uber ride,Transport,93.00,UPI,EXPENSE
+T00425,2026-09-24,Bakery,Food,188.00,Debit Card,EXPENSE
+T00426,2026-09-24,D-Mart groceries,Food,166.00,Cash,EXPENSE
+T00427,2026-09-24,Zomato order,Food,398.00,UPI,EXPENSE
+T00428,2026-09-25,Movie tickets,Entertainment,657.00,UPI,EXPENSE
+T00429,2026-09-26,Zomato order,Food,415.00,UPI,EXPENSE
+T00430,2026-09-27,Canteen lunch,Food,330.00,Debit Card,EXPENSE
+T00431,2026-09-27,D-Mart groceries,Food,195.00,UPI,EXPENSE
+T00432,2026-09-28,D-Mart groceries,Food,179.00,Cash,EXPENSE
+T00433,2026-09-30,Fruit and vegetables,Food,143.00,UPI,EXPENSE
+T00434,2026-09-30,Late night Swiggy order,Food,301.00,UPI,EXPENSE
+T00435,2026-09-30,Month-end metro recharge,Transport,200.00,UPI,EXPENSE
+T00436,2026-09-30,Uber ride,Transport,252.00,UPI,EXPENSE
+T00437,2026-10-01,Bakery,Food,163.00,UPI,EXPENSE
+T00438,2026-10-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00439,2026-10-03,Canteen lunch,Food,379.00,UPI,EXPENSE
+T00440,2026-10-03,D-Mart groceries,Food,335.00,Credit Card,EXPENSE
+T00441,2026-10-04,Chai and snacks,Food,217.00,UPI,EXPENSE
+T00442,2026-10-04,Ola ride,Transport,256.00,UPI,EXPENSE
+T00443,2026-10-04,Zomato order,Food,413.00,UPI,EXPENSE
+T00444,2026-10-05,Auto fare,Transport,246.00,UPI,EXPENSE
+T00445,2026-10-05,Chai and snacks,Food,₹342.00,UPI,EXPENSE
+T00446,2026-10-06,Auto fare,Transport,107.00,UPI,EXPENSE
+T00447,2026-10-06,Electricity bill,Bills,1177.00,Debit Card,EXPENSE
+T00448,2026-10-06,Udemy course,Education,1042.00,UPI,EXPENSE
+T00449,2026-10-07,Amazon order,Shopping,1212.00,Debit Card,EXPENSE
+T00450,2026-10-07,Canteen lunch,Food,244.00,Debit Card,EXPENSE
+T00451,2026-10-08,Chai and snacks,Food,234.00,UPI,EXPENSE
+T00452,2026-10-08,Stationery and xerox,Education,732.00,Credit Card,EXPENSE
+T00453,2026-10-09,Dinner with friends,,96.00,Debit Card,EXPENSE
+T00454,09-10-2026,Fruit and vegetables,Food,261.00,Cash,EXPENSE
+T00455,2026-10-11,D-Mart groceries,Food,212.00,UPI,EXPENSE
+T00456,2026-10-11,Jio mobile recharge,Bills,349.00,UPI,EXPENSE
+T00457,2026-10-12,Zomato order, Food,201.00,Credit Card,EXPENSE
+T00458,2026-10-15,Bakery,Food,130.00,UPI,EXPENSE
+T00459,2026-10-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00460,2026-10-15,Uber ride,Transport,102.00,UPI,EXPENSE
+T00461,2026-10-16,Auto fare,Transport,71.00,Cash,EXPENSE
+T00462,2026-10-16,Dinner with friends,Food,409.00,UPI,EXPENSE
+T00463,2026-10-18,Bowling with friends,Entertainment,384.00,UPI,EXPENSE
+T00464,2026-10-18,Chai and snacks,Food,81.00,UPI,EXPENSE
+T00465,2026-10-18,Metro card recharge,Transport,308.00,UPI,EXPENSE
+T00466,2026-10-18,Pharmacy purchase,Health,349.00,Cash,EXPENSE
+T00467,2026-10-18,WiFi broadband,Bills,600.00,UPI,EXPENSE
+T00468,2026-10-19,Fruit and vegetables,Food,245.00,UPI,EXPENSE
+T00469,2026-10-20,Flipkart order,Shopping,767.00,UPI,EXPENSE
+T00470,2026-10-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00471,2026-10-21,Bakery,Food,108.00,UPI,EXPENSE
+T00472,2026-10-21,Chai and snacks,Food,336.00,UPI,EXPENSE
+T00473,2026-10-21,Metro card recharge,Transport,225.00,UPI,EXPENSE
+T00474,2026-10-21,Ola ride,Transport,182.00,UPI,EXPENSE
+T00475,2026-10-21,Swiggy order,Food,216.00,UPI,EXPENSE
+T00476,2026-10-21,Uber ride,Transport,261.00,Debit Card,EXPENSE
+T00477,2026-10-22,Bus pass top-up,Transport,292.00,Cash,EXPENSE
+T00478,2026-10-22,Zomato order,Food,259.00,UPI,EXPENSE
+T00479,2026-10-23,Gaming top-up,Entertainment,624.00,Cash,EXPENSE
+T00480,2026-10-23,Metro card recharge,Transport,102.00,UPI,EXPENSE
+T00481,2026-10-24,Bus pass top-up,Transport,283.00,UPI,EXPENSE
+T00482,2026-10-25,Dinner with friends,Food,106.00,UPI,EXPENSE
+T00483,2026-10-25,Shoes purchase,Shopping,986.00,Debit Card,EXPENSE
+T00484,2026-10-26,Auto fare,Transport,315.00,UPI,EXPENSE
+T00485,2026-10-26,Swiggy order,Food,344.00,UPI,EXPENSE
+T00486,2026-10-27,Shoes purchase,Shopping,1539.00,Debit Card,EXPENSE
+T00487,2026-10-28,Chai and snacks,Food,201.00,Debit Card,EXPENSE
+T00488,2026-10-28,Flipkart order,Shopping,2190.00,UPI,EXPENSE
+T00489,2026-10-30,Uber ride,Transport,60.00,Debit Card,EXPENSE
+T00490,2026-10-31,Late night Swiggy order,Food,358.00,Debit Card,EXPENSE
+T00491,2026-10-31,Month-end metro recharge,Transport,200.00,Debit Card,EXPENSE
+T00492,2026-10-31,Swiggy order,Food,94.00,UPI,EXPENSE
+T00493,2026-11-01,Myntra clothes,Shopping,458.00,UPI,EXPENSE
+T00494,2026-11-01,Room rent,Rent,8000.00,Bank Transfer,EXPENSE
+T00495,2026-11-01,Swiggy order,Food,95.00,UPI,EXPENSE
+T00496,2026-11-02,Flipkart order,Shopping,411.00,Cash,EXPENSE
+T00377,2026-08-26,Bowling with friends,Entertainment,635.00,UPI,EXPENSE
+T00497,2026-11-02,Metro card recharge,Transport,271.00,UPI,EXPENSE
+T00498,2026-11-02,Refund - Shoes purchase,Shopping,986.00,Debit Card,REFUND
+T00499,2026-11-03,Zomato order,,417.00,Cash,EXPENSE
+T00500,2026-11-05,Auto fare,Transport,142.00,UPI,EXPENSE
+T00501,2026-11-05,Electricity bill,Bills,980.00,Cash,EXPENSE
+T00502,2026-11-06,Dinner with friends,Food,107.00,Credit Card,EXPENSE
+T00503,2026-11-07,Uber ride,,199.00,Credit Card,EXPENSE
+T00504,2026-11-09,D-Mart groceries,Food,263.00,UPI,EXPENSE
+T00505,2026-11-09,Fruit and vegetables,Food,232.00,Cash,EXPENSE
+T00506,2026-11-09,Zomato order,Food,88.00,Credit Card,EXPENSE
+T00507,2026-11-10,Canteen lunch,Food,349.00,UPI,EXPENSE
+T00508,2026-11-10,Stationery and xerox,Education,898.00,UPI,EXPENSE
+T00509,2026-11-11,Canteen lunch,Food,69.00,UPI,EXPENSE
+T00510,2026-11-12,Dinner with friends,Food,346.00,Cash,EXPENSE
+T00511,2026-11-13,Jio mobile recharge,Bills,349.00,Cash,EXPENSE
+T00512,2026-11-13,Ola ride,Transport,222.00,UPI,EXPENSE
+T00513,2026-11-13,Uber ride,Transport,93.00,UPI,EXPENSE
+T00514,2026-11-15,Netflix subscription,Entertainment,199.00,Credit Card,EXPENSE
+T00515,2026-11-15,Uber ride,Transport,141.00,Credit Card,EXPENSE
+T00516,2026-11-15,WiFi broadband,Bills,600.00,Cash,EXPENSE
+T00517,2026-11-16,Swiggy order,Food,69.00,Credit Card,EXPENSE
+T00518,2026-11-17,Auto fare,Transport,269.00,Cash,EXPENSE
+T00519,2026-11-17,Dinner with friends,Food,220.00,Debit Card,EXPENSE
+T00520,2026-11-17,Myntra clothes,Shopping,2340.00,UPI,EXPENSE
+T00521,2026-11-17,Uber ride,Transport,255.00,Cash,EXPENSE
+T00522,2026-11-17,Zomato order,,341.00,UPI,EXPENSE
+T00523,2026-11-20,D-Mart groceries,Food,66.00,Cash,EXPENSE
+T00524,2026-11-20,Spotify Premium,Entertainment,119.00,Credit Card,EXPENSE
+T00525,2026-11-25,Fruit and vegetables,Food,202.00,Debit Card,EXPENSE
+T00526,2026-11-26,Bakery,Food,175.00,UPI,EXPENSE
+T00527,2026-11-26,Zomato order,Food,258.00,Credit Card,EXPENSE
+T00528,2026-11-28,Canteen lunch,Food,186.00,UPI,EXPENSE
+T00529,2026-11-29,Swiggy order,Food,81.00,Cash,EXPENSE
+T00530,2026-11-30,Late night Swiggy order,Food,376.00,UPI,EXPENSE
+T00531,2026-11-30,Month-end metro recharge,Transport,200.00,Debit Card,EXPENSE
+T00532,2026-03-14,UPI-98213 payment,,350.00,UPI,EXPENSE
+T00533,2026-05-09,Misc payment,,500.00,UPI,EXPENSE
+T00534,2026-08-21,Transfer to friend,,1200.00,UPI,EXPENSE
+T00535,2026-10-05,Unknown merchant,,275.00,UPI,EXPENSE

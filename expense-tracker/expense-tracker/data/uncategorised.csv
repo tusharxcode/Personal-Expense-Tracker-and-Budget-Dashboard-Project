@@ -1,0 +1,5 @@
+txn_id,txn_date,description,amount
+T00532,2026-03-14,UPI-98213 payment,350.0
+T00533,2026-05-09,Misc payment,500.0
+T00534,2026-08-21,Transfer to friend,1200.0
+T00535,2026-10-05,Unknown merchant,275.0
